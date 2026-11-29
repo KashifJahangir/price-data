@@ -3532,7 +3532,7 @@
           "price": 105000.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/gigabyte-gaming-oc-geforce-rtx-3070-8gb-gddr6-pci-express-4-0-atx-video-card-used/",
-          "availability": "available",
+          "availability": "not available",
           "tdp": 220.0,
           "company": "Nvidia",
           "powerConnectors": "1x 12-pin (or 2x 8-pin via adapter)",
@@ -4019,8 +4019,8 @@
         {
           "Name": "ASUS RTX 5050 8GB",
           "storeName": "Zah Computers",
-          "price": 142000.0,
-          "previousprice": 133500.0,
+          "price": 154000.0,
+          "previousprice": 142000.0,
           "url": "https://zahcomputers.pk/product/asus-dual-geforce-rtx-5050-8gb-gddr6-pci-express-5-0-x8-atx-graphics-card/",
           "availability": "available",
           "tdp": 130,
@@ -4030,7 +4030,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "128-bit",
           "bandwidth": "256 GB/s",
-          "updatedAt": 1793534034
+          "updatedAt": 1795954434
         },
         {
           "Name": "MSI RTX 5050 8GB",
@@ -4883,8 +4883,8 @@
         {
           "Name": "ASUS RTX 5060 8GB",
           "storeName": "Zah Computers",
-          "price": 185000.0,
-          "previousprice": 164000.0,
+          "price": 198000.0,
+          "previousprice": 185000.0,
           "url": "https://zahcomputers.pk/product/asus-dual-geforce-rtx-5060-8gb-white-gddr7-oc-edition-graphics-card/",
           "availability": "available",
           "tdp": 145,
@@ -4894,7 +4894,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1793534034
+          "updatedAt": 1795954434
         },
         {
           "Name": "MSI RTX 5060 8GB",
@@ -5934,8 +5934,8 @@
         {
           "Name": "ASUS RTX 5060 TI 8GB",
           "storeName": "Zah Computers",
-          "price": 195000.0,
-          "previousprice": 186000.0,
+          "price": 208000.0,
+          "previousprice": 195000.0,
           "url": "https://zahcomputers.pk/product/asus-dual-geforce-rtx-5060-ti-8gb-gddr7-pci-express-5-0-x8-atx-graphics-card/",
           "availability": "available",
           "tdp": 180,
@@ -5945,7 +5945,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1793534034
+          "updatedAt": 1795954434
         },
         {
           "Name": "ASUS RTX 5060 TI 8GB",
@@ -6560,17 +6560,18 @@
         {
           "Name": "ASUS RTX 5060 TI 16GB",
           "storeName": "Zah Computers",
-          "price": 194999.0,
-          "previousprice": null,
+          "price": 310000.0,
+          "previousprice": 194999.0,
           "url": "https://zahcomputers.pk/product/asus-dual-geforce-rtx-5060-ti-16gb-gddr7-oc-edition-gaming-graphics-card/",
-          "availability": "not available",
+          "availability": "available",
           "tdp": 180,
           "company": "Nvidia",
           "powerConnectors": "1x 8-pin",
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
-          "bandwidth": "448 GB/s"
+          "bandwidth": "448 GB/s",
+          "updatedAt": 1795954434
         },
         {
           "Name": "ASUS RTX 5060 TI 16GB",
@@ -9154,7 +9155,7 @@
           "price": 790000.0,
           "previousprice": 690000.0,
           "url": "https://zahcomputers.pk/product/asus-rog-astral-geforce-rtx-5080-16gb-gddr7-oc-edition-graphics-card/",
-          "availability": "available",
+          "availability": "not available",
           "tdp": 360.0,
           "company": "Nvidia",
           "powerConnectors": "1x 12VHPWR",
@@ -9167,17 +9168,18 @@
         {
           "Name": "Asus ROG Astral GeForce RTX 5080 16GB ",
           "storeName": "Zah Computers",
-          "price": 690000.0,
-          "previousprice": null,
+          "price": 830000.0,
+          "previousprice": 690000.0,
           "url": "https://zahcomputers.pk/product/asus-rog-astral-geforce-rtx-5080-16gb-gddr7-oc-edition-graphics-card-white/",
-          "availability": "not available",
+          "availability": "available",
           "tdp": 360,
           "company": "Nvidia",
           "powerConnectors": "1x 12VHPWR",
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "960 GB/s"
+          "bandwidth": "960 GB/s",
+          "updatedAt": 1795954434
         }
       ]
     },
@@ -10267,8 +10269,8 @@
         {
           "Name": "RYZEN 9 9950X3D",
           "storeName": "Zah Computers",
-          "price": 198000.0,
-          "previousprice": 185000.0,
+          "price": 190000.0,
+          "previousprice": 198000.0,
           "url": "https://zahcomputers.pk/product/amd-ryzen-9-9950x3d-4-4-ghz-16-core-am5-gaming-processor/",
           "availability": "available",
           "Socket": "AM5",
@@ -10277,7 +10279,7 @@
           "TDP": "170W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR5-5600",
-          "updatedAt": 1795349868
+          "updatedAt": 1795954434
         },
         {
           "Name": "RYZEN 9 9950X3D",
@@ -10595,8 +10597,8 @@
         {
           "Name": "RYZEN 5 9600X",
           "storeName": "Zah Computers",
-          "price": 53999.0,
-          "previousprice": null,
+          "price": 50500.0,
+          "previousprice": 53999.0,
           "url": "https://zahcomputers.pk/product/amd-ryzen-5-9600x-3-9-ghz-6-core-am5-processor-tray/",
           "availability": "available",
           "Socket": "AM5",
@@ -10604,7 +10606,8 @@
           "Frequency": "3.9 GHz / 5.4 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR5-5600"
+          "Memory Support": "DDR5-5600",
+          "updatedAt": 1795954434
         },
         {
           "Name": "RYZEN 5 9600X",
@@ -12087,8 +12090,8 @@
         {
           "Name": "RYZEN 7 5700X",
           "storeName": "Zah Computers",
-          "price": 49000.0,
-          "previousprice": null,
+          "price": 48000.0,
+          "previousprice": 49000.0,
           "url": "https://zahcomputers.pk/product/amd-ryzen-7-5700x-desktop-processor-tray/",
           "availability": "available",
           "Socket": "AM4",
@@ -12096,7 +12099,8 @@
           "Frequency": "3.4 GHz / 4.6 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 4.0",
-          "Memory Support": "DDR4-3200"
+          "Memory Support": "DDR4-3200",
+          "updatedAt": 1795954434
         },
         {
           "Name": "RYZEN 7 5700X",
@@ -12693,8 +12697,8 @@
         {
           "Name": "CORE I5-14400F",
           "storeName": "Zah Computers",
-          "price": 44500.0,
-          "previousprice": null,
+          "price": 43500.0,
+          "previousprice": 44500.0,
           "url": "https://zahcomputers.pk/product/intel-core-i5-14400f-2-5-ghz-10-core-lga-1700-processor-tray/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -12702,7 +12706,8 @@
           "Frequency": "2.5 GHz / 4.7 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-4800"
+          "Memory Support": "DDR4-3200 / DDR5-4800",
+          "updatedAt": 1795954434
         },
         {
           "Name": "Intel Core-i5 14400F ",
@@ -13040,7 +13045,7 @@
           "price": 72000.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/intel-core-ultra-5-245k-core-ultra-5-series-2-arrow-lake-14-core-6p8e-lga-1851-125w-desktop-processor/",
-          "availability": "available",
+          "availability": "not available",
           "Socket": "LGA1851",
           "Foundry": "AMD",
           "Frequency": "4.2 GHz / 5.2 GHz",
@@ -14321,8 +14326,8 @@
         {
           "Name": "CORE ULTRA 9 285K",
           "storeName": "Zah Computers",
-          "price": 159999.0,
-          "previousprice": null,
+          "price": 155000.0,
+          "previousprice": 159999.0,
           "url": "https://zahcomputers.pk/product/intel-core-ultra-9-processor-285k-extreme-performance-efficient/",
           "availability": "available",
           "Socket": "LGA1851",
@@ -14330,7 +14335,8 @@
           "Frequency": "3.7 GHz / 5.7 GHz",
           "TDP": "125W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR5-6400"
+          "Memory Support": "DDR5-6400",
+          "updatedAt": 1795954434
         },
         {
           "Name": "CORE ULTRA 9 285K",
@@ -19916,8 +19922,8 @@
         {
           "Name": "Asus Prime H610M-K D5 Intel® H610 (LGA 1700) micro-ATX motherboard, DDR5, PCIe 4.0, M.2 slot, Realtek 1 Gb Ethernet, HDMI™, VGA, USB 3.2 Gen 1, SATA 6 Gbps, Addressable Gen 2 headers, Aura Sync",
           "storeName": "Zah Computers",
-          "price": 24800.0,
-          "previousprice": 25000.0,
+          "price": 24500.0,
+          "previousprice": 24800.0,
           "url": "https://zahcomputers.pk/product/asus-prime-h610m-k-d5-intel-h610-lga-1700-micro-atx-motherboard-ddr5-pcie-4-0-m-2-slot-realtek-1-gb-ethernet-hdmi-vga-usb-3-2-gen-1-sata-6-gbps-addressable-gen-2-headers-aur/",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -19927,7 +19933,7 @@
           "Maximum Speed": "4800 MHz",
           "PCIe Slot Generation": "PCIe 4.0",
           "powerConnectors": "24-pin + 8-pin",
-          "updatedAt": 1793534034
+          "updatedAt": 1795954434
         },
         {
           "Name": "ASUS H610M-K ARGB Motherboard – DDR5",
@@ -20046,8 +20052,8 @@
         {
           "Name": "Asus Prime H610M-K D4 Intel® H610 (LGA 1700) mic-ATX motherboard with DDR4, PCIe 4.0, M.2 slot, Realtek 1 Gb Ethernet, HDMI®, D-Sub, USB 3.2 Gen 1 ports, SATA 6 Gbps, COM header, RGB header",
           "storeName": "Zah Computers",
-          "price": 24000.0,
-          "previousprice": 24799.0,
+          "price": 24500.0,
+          "previousprice": 24000.0,
           "url": "https://zahcomputers.pk/product/asus-prime-h610m-k-d4intel-h610-lga-1700-mic-atx-motherboard-with-ddr4-pcie-4-0-m-2-slot-realtek-1-gb-ethernet-hdmi-d-sub-usb-3-2-gen-1-ports-sata-6-gbps-com-header-rgb-header/",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -20057,7 +20063,7 @@
           "Maximum Speed": "3200 MHz",
           "PCIe Slot Generation": "PCIe 4.0",
           "powerConnectors": "24-pin + 8-pin",
-          "updatedAt": 1793534034
+          "updatedAt": 1795954434
         },
         {
           "Name": "Gigabyte H610M K DDR4 Motherboard PCIe 4.0* Design, Gen3 x4 M.2, GbE LAN, Anti-Sulfur Resistor, Smart Fan 6",
@@ -20526,8 +20532,8 @@
         {
           "Name": "ASUS Prime B760M-K D4, LGA 1700 mATX Motherboard",
           "storeName": "Zah Computers",
-          "price": 29199.0,
-          "previousprice": null,
+          "price": 31500.0,
+          "previousprice": 29199.0,
           "url": "https://zahcomputers.pk/product/asus-prime-b760m-k-d4-lga-1700-matx-motherboard/",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -20536,7 +20542,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "5333+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1795954434
         },
         {
           "Name": "ASUS Prime B760M-K D4 Motherboard",
@@ -21073,8 +21080,8 @@
         {
           "Name": "ASUS PRIME B760M-A DDR4 LGA 1700 Micro-ATX Motherboard",
           "storeName": "Zah Computers",
-          "price": 34700.0,
-          "previousprice": null,
+          "price": 38500.0,
+          "previousprice": 34700.0,
           "url": "https://zahcomputers.pk/product/asus-prime-b760m-a-ddr4-lga-1700-micro-atx-motherboard/",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -21083,7 +21090,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "5333+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1795954434
         },
         {
           "Name": "ASUS Prime B760M-A DDR4 LGA1700 mATX Motherboard",
@@ -21955,8 +21963,8 @@
         {
           "Name": "ASUS B760M-AYW WIFI Micro-ATX Motherboard – Intel B760, LGA 1700, DDR5, WiFi 6, PCIe 4.0, Dual M.2, 2.5Gb LAN",
           "storeName": "Zah Computers",
-          "price": 38499.0,
-          "previousprice": null,
+          "price": 39000.0,
+          "previousprice": 38499.0,
           "url": "https://zahcomputers.pk/product/asus-b760m-ayw-wifi-micro-atx-motherboard/",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -21965,7 +21973,8 @@
           "Maximum Capacity": "192 GB",
           "Maximum Speed": "6800+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1795954434
         }
       ]
     },
@@ -26411,8 +26420,8 @@
         {
           "Name": "Gigabyte Z890 AORUS PRO ICE Intel Z890 ATX Motherboard ",
           "storeName": "Zah Computers",
-          "price": 145000.0,
-          "previousprice": null,
+          "price": 110000.0,
+          "previousprice": 145000.0,
           "url": "https://zahcomputers.pk/product/gigabyte-z890-aorus-pro-ice-intel-z890-atx-motherboard-lga-1851-ddr5-pcie-5-0-wi-fi-7-thunderbolt-4-5gbe-lan/",
           "availability": "available",
           "CPU Socket": "LGA1851",
@@ -26421,7 +26430,8 @@
           "Maximum Capacity": "256 GB",
           "Maximum Speed": "8400+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 5.0",
-          "powerConnectors": "24-pin + 8-pin (or 8+4)"
+          "powerConnectors": "24-pin + 8-pin (or 8+4)",
+          "updatedAt": 1795954434
         }
       ]
     },
@@ -30508,16 +30518,16 @@
         {
           "Name": "Corsair Vengeance RGB 32GB (2 x 16GB) 6000Mhz",
           "storeName": "Zah Computers",
-          "price": 189999.0,
-          "previousprice": 79500.0,
+          "price": 199999.0,
+          "previousprice": 189999.0,
           "url": "https://zahcomputers.pk/product/corsair-vengeance-rgb-32gb-2-x-16gb-288-pin-pc-ram-ddr5-6000-pc5-48000-desktop-memory/",
-          "availability": "not available",
+          "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "DIMM (Desktop)",
           "Clock Speed": "6000 MHz",
           "Maximum Capacity": "32 GB",
           "Maximum Speed": "6000 MHz",
-          "updatedAt": 1794746655
+          "updatedAt": 1795954434
         },
         {
           "Name": "Corsair VENGEANCE® 32GB (2x16GB) 6000MT/s",
@@ -40775,8 +40785,8 @@
         {
           "Name": "XPG GAMMIX S70 BLADE 1TB PCIe Gen4x4 M.2 2280 Solid State Drive",
           "storeName": "Zah Computers",
-          "price": 52999.0,
-          "previousprice": null,
+          "price": 57999.0,
+          "previousprice": 52999.0,
           "url": "https://zahcomputers.pk/product/xpg-gammix-s70-blade-1tb-pcie-gen4x4-m-2-2280-solid-state-drive/",
           "availability": "available",
           "Interface": "PCIe",
@@ -40784,7 +40794,8 @@
           "Capacity": "1 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "7400 MB/s",
-          "Sequential Write": "7400 MB/s"
+          "Sequential Write": "7400 MB/s",
+          "updatedAt": 1795954434
         },
         {
           "Name": "XPG Gammix S70 Blade 1TB - Works with PlayStation 5",
@@ -41668,8 +41679,8 @@
         {
           "Name": "Transcend StoreJet 25M3S 2TB USB 3.1 ",
           "storeName": "Zah Computers",
-          "price": 34699.0,
-          "previousprice": null,
+          "price": 36000.0,
+          "previousprice": 34699.0,
           "url": "https://zahcomputers.pk/product/transcend-storejet-25m3g-2tb-usb-3-2-gen-1-portable-hard-drive-iron-gray/",
           "availability": "not available",
           "Interface": "Unknown",
@@ -41677,7 +41688,8 @@
           "Capacity": "2 TB",
           "Form Factor": "Unknown",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1795954434
         }
       ]
     },
@@ -45595,7 +45607,7 @@
           "price": 135000.0,
           "previousprice": 125000.0,
           "url": "https://zahcomputers.pk/product/enovo-ln950-4tb-m-2-nvme-pcie-gen4-x4-internal-ssd/",
-          "availability": "available",
+          "availability": "not available",
           "Interface": "PCIe",
           "Protocol": "NVMe PCIe 4.0 x4",
           "Capacity": "4 TB",
@@ -49064,16 +49076,17 @@
         {
           "Name": "HikSemi Future 4TB M.2 PCIe 4.0 NVMe SSD",
           "storeName": "Zah Computers",
-          "price": 95000.0,
-          "previousprice": null,
+          "price": 160000.0,
+          "previousprice": 95000.0,
           "url": "https://zahcomputers.pk/product/hiksemi-future-4tb-m-2-pcie-4-0-nvme-ssd/",
-          "availability": "not available",
+          "availability": "available",
           "Interface": "PCIe",
           "Protocol": "NVMe PCIe 4.0 x4",
           "Capacity": "4 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "5000-7000 MB/s",
-          "Sequential Write": "4000-6500 MB/s"
+          "Sequential Write": "4000-6500 MB/s",
+          "updatedAt": 1795954434
         }
       ]
     },
@@ -55162,11 +55175,12 @@
         {
           "Name": "Thermaltake ToughPower GT 750W  80 Plus Gold ",
           "storeName": "Zah Computers",
-          "price": 25000.0,
-          "previousprice": null,
+          "price": 24799.0,
+          "previousprice": 25000.0,
           "url": "https://zahcomputers.pk/product/thermaltake-toughpower-gt-750w-atx-3-1-standard-power-supply-80-plus-gold-efficiency-fully-modular-smart-zero-fan-native-300w-pcie-5-1-connector-black/",
           "availability": "available",
-          "Wattage": "750W"
+          "Wattage": "750W",
+          "updatedAt": 1795954434
         },
         {
           "Name": "Thermaltake ToughPower GT 750W  80 Plus Gold ",
@@ -55174,7 +55188,7 @@
           "price": 24799.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/thermaltake-toughpower-gt-750w-atx-3-1-standard-power-supply-80-plus-gold-efficiency-fully-modular-smart-zero-fan-native-300w-pcie-5-1-connector-snow/",
-          "availability": "not available",
+          "availability": "available",
           "Wattage": "750W"
         }
       ]
@@ -56337,11 +56351,12 @@
         {
           "Name": "Thermaltake Toughpower PT 1000W 80 Plus Platinum r",
           "storeName": "Zah Computers",
-          "price": 44999.0,
-          "previousprice": null,
+          "price": 43999.0,
+          "previousprice": 44999.0,
           "url": "https://zahcomputers.pk/product/thermaltake-toughpower-pt-1000w-80-plus-platinum-power-supply-atx-3-1-600w-12v-2x6-connector-included-full-modular/",
           "availability": "available",
-          "Wattage": "1000W"
+          "Wattage": "1000W",
+          "updatedAt": 1795954434
         }
       ]
     },
@@ -57813,7 +57828,7 @@
           "price": 18500.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/thermalright-kg-650-650w-80-plus-gold-fully-modular-atx-3-1-power-supply/",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "650W"
         }
       ]
