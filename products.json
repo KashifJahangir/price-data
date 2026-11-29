@@ -52624,11 +52624,12 @@
         {
           "Name": "Thermalright SP-1000 Platinum 80+ ",
           "storeName": "AMD House",
-          "price": 37500.0,
-          "previousprice": null,
+          "price": 41000.0,
+          "previousprice": 37500.0,
           "url": "https://amdhouse.pk/product/thermalright-sp-1000-platinum-80-platinum-certified-psu-new-in-2-years-warranty/",
-          "availability": "available",
-          "Wattage": "1000W"
+          "availability": "not available",
+          "Wattage": "1000W",
+          "updatedAt": 1795929430
         },
         {
           "Name": "Thermalright SP-1000 1000W 80 Plus Platinum",
@@ -52706,7 +52707,7 @@
           "price": 34500.0,
           "previousprice": null,
           "url": "https://amdhouse.pk/product/thermalright-ax-1000-80-gold-1000w-psu-new-in-2-years-warranty/",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "1000W"
         },
         {
@@ -52746,11 +52747,12 @@
         {
           "Name": "Thermalright SP-750 750W 80 Plus Platinum",
           "storeName": "Junaid Tech",
-          "price": 23999.0,
-          "previousprice": null,
+          "price": 23499.0,
+          "previousprice": 23999.0,
           "url": "https://www.junaidtech.pk/product/thermalright-sp750-platinum-power-supply",
           "availability": "available",
-          "Wattage": "750W"
+          "Wattage": "750W",
+          "updatedAt": 1795929486
         },
         {
           "Name": "Thermalright SP-750-W 750W 80 Plus Platinum ",
@@ -52888,7 +52890,7 @@
           "price": 26499.0,
           "previousprice": null,
           "url": "https://rbtechngames.com/shop-2/computers/power-supplies/thermalright-tg-850s-850w-80-plus-gold-power-supply/",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "850W"
         },
         {
@@ -54035,7 +54037,7 @@
           "price": 11799.0,
           "previousprice": null,
           "url": "https://www.junaidtech.pk/product/silverstone-strider-550-ef-power-supply",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "550W"
         }
       ]
@@ -54860,7 +54862,7 @@
           "price": 22999.0,
           "previousprice": 22499.0,
           "url": "https://www.junaidtech.pk/product/cougar-gr-850w-gold-fully-modular-power-supply",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "850W",
           "updatedAt": 1794896528
         },
@@ -55122,20 +55124,22 @@
         {
           "Name": "Thermaltake ToughPower GT Snow 750W  80 Plus ",
           "storeName": "Junaid Tech",
-          "price": 25999.0,
-          "previousprice": null,
+          "price": 20299.0,
+          "previousprice": 25999.0,
           "url": "https://www.junaidtech.pk/product/thermaltake-toughpower-gt-snow-750w-power-supply",
-          "availability": "not available",
-          "Wattage": "750W"
+          "availability": "available",
+          "Wattage": "750W",
+          "updatedAt": 1795930061
         },
         {
           "Name": "Thermaltake ToughPower GT Snow 850W  80 Plus Gold ",
           "storeName": "Junaid Tech",
-          "price": 28499.0,
-          "previousprice": null,
+          "price": 24299.0,
+          "previousprice": 28499.0,
           "url": "https://www.junaidtech.pk/product/thermaltake-toughpower-gt-snow-850w-atx-3-1-power-supply",
-          "availability": "not available",
-          "Wattage": "750W"
+          "availability": "available",
+          "Wattage": "750W",
+          "updatedAt": 1795930063
         },
         {
           "Name": "Thermaltake ToughPower GT 850W 80 Plus Gold ",
@@ -56295,21 +56299,22 @@
         {
           "Name": "Thermaltake Toughpower PT 1000W 80 Plus Platinum ",
           "storeName": "Junaid Tech",
-          "price": 46799.0,
-          "previousprice": 46999.0,
+          "price": 38299.0,
+          "previousprice": 46799.0,
           "url": "https://www.junaidtech.pk/product/thermaltake-toughpower-pt-1000w-80-plus-platinum-power-supply",
           "availability": "available",
           "Wattage": "1000W",
-          "updatedAt": 1793855080
+          "updatedAt": 1795930314
         },
         {
           "Name": "Thermaltake Toughpower PT 1200W 80 Plus Platinum ",
           "storeName": "Junaid Tech",
-          "price": 52999.0,
-          "previousprice": null,
+          "price": 47299.0,
+          "previousprice": 52999.0,
           "url": "https://www.junaidtech.pk/product/thermaltake-toughpower-pt-1200w-platinum-power-supply",
-          "availability": "not available",
-          "Wattage": "1000W"
+          "availability": "available",
+          "Wattage": "1000W",
+          "updatedAt": 1795930317
         },
         {
           "Name": "Thermaltake Toughpower PT 1000W 80 Plus Platinum",
@@ -60232,7 +60237,7 @@
           "price": 23499.0,
           "previousprice": null,
           "url": "https://rbtechngames.com/shop-2/computers/power-supplies/xpg-kyber-850w-80-plus-gold-power-supply-atx-3-0-non-modular/",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "850W"
         },
         {
@@ -60272,11 +60277,12 @@
         {
           "Name": "MSI MAG A850GL PCIE 5 White Gaming",
           "storeName": "Junaid Tech",
-          "price": 29499.0,
-          "previousprice": null,
+          "price": 33999.0,
+          "previousprice": 29499.0,
           "url": "https://www.junaidtech.pk/product/msi-mag-a850gl-pcie5-white-gold-power-supply",
           "availability": "available",
-          "Wattage": "850W"
+          "Wattage": "850W",
+          "updatedAt": 1795931019
         },
         {
           "Name": "MSI MAG A850GL Gaming Power Supply, 850W",
