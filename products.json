@@ -1102,7 +1102,7 @@
           "price": 50000.0,
           "previousprice": null,
           "url": "https://zicomputer.com/product/gigabyte-gtx-1660-super/",
-          "availability": "available",
+          "availability": "not available",
           "tdp": 125,
           "company": "Nvidia",
           "powerConnectors": "1x 8-pin",
@@ -3611,10 +3611,10 @@
         {
           "Name": "XFX RX 7600 XT 16GB",
           "storeName": "AMD House",
-          "price": 98000.0,
-          "previousprice": 95000.0,
+          "price": 101000.0,
+          "previousprice": 98000.0,
           "url": "https://amdhouse.pk/product/xfx-swft-rx-7600-xt-16gb-dual-fan-used-without-box-in-2-months-warranty/",
-          "availability": "available",
+          "availability": "not available",
           "tdp": 190,
           "company": "AMD",
           "powerConnectors": "2x 8-pin",
@@ -3622,7 +3622,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "128-bit",
           "bandwidth": "288 GB/s",
-          "updatedAt": 1793941005
+          "updatedAt": 1796018344
         },
         {
           "Name": "Onda Radeon RX 7600 XT 16GB",
@@ -3652,7 +3652,7 @@
           "price": 98000.0,
           "previousprice": 95000.0,
           "url": "https://amdhouse.pk/product/xfx-qick-rx-6750-xt-12gb-gddr6-used-no-box/",
-          "availability": "available",
+          "availability": "not available",
           "tdp": 230,
           "company": "AMD",
           "powerConnectors": "1x 8-pin + 1x 6-pin",
@@ -4327,17 +4327,18 @@
         {
           "Name": "POWERCOLOR RX 9060 XT 8GB",
           "storeName": "AMD House",
-          "price": 115000.0,
-          "previousprice": null,
+          "price": 145000.0,
+          "previousprice": 115000.0,
           "url": "https://amdhouse.pk/product/powercolor-reaper-rx-9060-xt-8gb-new-in-10-months-warranty/",
-          "availability": "not available",
+          "availability": "available",
           "tdp": 150,
           "company": "AMD",
           "powerConnectors": "1x 8-pin",
           "memorySize": "8 GB",
           "memoryType": "GDDR6",
           "memoryBus": "128-bit",
-          "bandwidth": "288 GB/s"
+          "bandwidth": "288 GB/s",
+          "updatedAt": 1796018459
         }
       ]
     },
@@ -4899,8 +4900,8 @@
         {
           "Name": "MSI RTX 5060 8GB",
           "storeName": "Junaid Tech",
-          "price": 194999.0,
-          "previousprice": 122999.0,
+          "price": 182999.0,
+          "previousprice": 194999.0,
           "url": "https://www.junaidtech.pk/product/msi-geforce-rtx-5060-8g-ventus-2x-oc-graphics-card",
           "availability": "available",
           "tdp": 145,
@@ -4910,7 +4911,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1793941205
+          "updatedAt": 1796018539
         },
         {
           "Name": "MSI RTX 5060 8GB",
@@ -5352,8 +5353,8 @@
         {
           "Name": "XFX RX 7800 XT 16GB",
           "storeName": "AMD House",
-          "price": 167000.0,
-          "previousprice": 165000.0,
+          "price": 170000.0,
+          "previousprice": 167000.0,
           "url": "https://amdhouse.pk/product/xfx-swft-rx-7800-xt-16gb-dual-fan-used-without-box-in-2-months-warranty/",
           "availability": "available",
           "tdp": 263,
@@ -5363,7 +5364,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "256-bit",
           "bandwidth": "624 GB/s",
-          "updatedAt": 1794462045
+          "updatedAt": 1796018567
         },
         {
           "Name": "POWERCOLOR RX 7800 XT 16GB",
@@ -5465,17 +5466,18 @@
         {
           "Name": "Yeston RX 9060 XT 16GB",
           "storeName": "Junaid Tech",
-          "price": 154999.0,
-          "previousprice": null,
+          "price": 194999.0,
+          "previousprice": 154999.0,
           "url": "https://www.junaidtech.pk/product/asrock-rx-9060-xt-challenger-16gb-oc-gaming-graphics-card",
-          "availability": "not available",
+          "availability": "available",
           "tdp": 150,
           "company": "AMD",
           "powerConnectors": "1x 8-pin",
           "memorySize": "16 GB",
           "memoryType": "GDDR6",
           "memoryBus": "128-bit",
-          "bandwidth": "288 GB/s"
+          "bandwidth": "288 GB/s",
+          "updatedAt": 1796018586
         },
         {
           "Name": "POWERCOLOR RX 9060 XT 16GB",
@@ -5587,8 +5589,8 @@
         {
           "Name": "SAPPHIRE RX 9060 XT 16GB",
           "storeName": "Junaid Tech",
-          "price": 199999.0,
-          "previousprice": 179999.0,
+          "price": 214999.0,
+          "previousprice": 199999.0,
           "url": "https://www.junaidtech.pk/product/sapphire-pulse-rx-9060-xt-gaming-oc-graphics-card",
           "availability": "available",
           "tdp": 150,
@@ -5598,7 +5600,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "128-bit",
           "bandwidth": "288 GB/s",
-          "updatedAt": 1793439106
+          "updatedAt": 1796018622
         },
         {
           "Name": "SAPPHIRE RX 9060 XT 16GB",
@@ -5794,8 +5796,8 @@
         {
           "Name": "ZOTAC RTX 5060 TI 8GB",
           "storeName": "Zicomputer",
-          "price": 190000.0,
-          "previousprice": 165000.0,
+          "price": 195000.0,
+          "previousprice": 190000.0,
           "url": "https://zicomputer.com/product/zotac-gaming-geforce-rtx-5060-ti-8gb-twin-edge-oc/",
           "availability": "available",
           "tdp": 180,
@@ -5805,7 +5807,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1794981932
+          "updatedAt": 1796018665
         },
         {
           "Name": "ZOTAC RTX 5060 TI 8GB",
@@ -6295,17 +6297,18 @@
         {
           "Name": "Vastarmor RX 9070 12GB",
           "storeName": "AMD House",
-          "price": 225000.0,
-          "previousprice": null,
+          "price": 230000.0,
+          "previousprice": 225000.0,
           "url": "https://amdhouse.pk/product/vastarmor-rx-9070-gre-12gb-white-alloy-new-in-10-months-warranty/",
-          "availability": "not available",
+          "availability": "available",
           "tdp": 220,
           "company": "AMD",
           "powerConnectors": "2x 8-pin",
           "memorySize": "12 GB",
           "memoryType": "GDDR6",
           "memoryBus": "192-bit",
-          "bandwidth": "432 GB/s"
+          "bandwidth": "432 GB/s",
+          "updatedAt": 1796018703
         }
       ]
     },
@@ -6392,8 +6395,8 @@
         {
           "Name": "ZOTAC RTX 5060 TI 16GB",
           "storeName": "Zicomputer",
-          "price": 255000.0,
-          "previousprice": 235000.0,
+          "price": 275000.0,
+          "previousprice": 255000.0,
           "url": "https://zicomputer.com/product/zotac-gaming-geforce-rtx-5060-ti-16gb-twin-edge-compact-high-performance-gpu/",
           "availability": "available",
           "tdp": 180,
@@ -6403,7 +6406,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1793167809
+          "updatedAt": 1796018713
         },
         {
           "Name": "ZOTAC RTX 5060 TI 16GB",
@@ -6576,8 +6579,8 @@
         {
           "Name": "ASUS RTX 5060 TI 16GB",
           "storeName": "Zicomputer",
-          "price": 260000.0,
-          "previousprice": 245000.0,
+          "price": 280000.0,
+          "previousprice": 260000.0,
           "url": "https://zicomputer.com/product/asus-dual-geforce-rtx-5060-ti-16gb-oc/",
           "availability": "available",
           "tdp": 180,
@@ -6587,13 +6590,13 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1793167844
+          "updatedAt": 1796018755
         },
         {
           "Name": "ASUS RTX 5060 TI 16GB",
           "storeName": "Junaid Tech",
-          "price": 254999.0,
-          "previousprice": null,
+          "price": 269999.0,
+          "previousprice": 254999.0,
           "url": "https://www.junaidtech.pk/product/asus-dual-rtx-5060-ti-16gb-gddr7-oc-edition-graphics-card",
           "availability": "available",
           "tdp": 180,
@@ -6602,13 +6605,14 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
-          "bandwidth": "448 GB/s"
+          "bandwidth": "448 GB/s",
+          "updatedAt": 1796018757
         },
         {
           "Name": "PNY RTX 5060 TI 16GB",
           "storeName": "Zicomputer",
-          "price": 270000.0,
-          "previousprice": 265000.0,
+          "price": 285000.0,
+          "previousprice": 270000.0,
           "url": "https://zicomputer.com/product/pny-geforce-rtx-5060-ti-16gb-epic-x-rgb-oc/",
           "availability": "available",
           "tdp": 180,
@@ -6618,7 +6622,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1795508270
+          "updatedAt": 1796018759
         },
         {
           "Name": "PNY RTX 5060 TI 16GB",
@@ -6951,8 +6955,8 @@
         {
           "Name": "iGame RTX 5070 12GB",
           "storeName": "Zicomputer",
-          "price": 250000.0,
-          "previousprice": null,
+          "price": 315000.0,
+          "previousprice": 250000.0,
           "url": "https://zicomputer.com/product/igame-geforce-rtx-5070-vulcan-oc-12gb-v/",
           "availability": "not available",
           "tdp": 250,
@@ -6961,7 +6965,8 @@
           "memorySize": "12 GB",
           "memoryType": "GDDR7",
           "memoryBus": "192-bit",
-          "bandwidth": "672 GB/s"
+          "bandwidth": "672 GB/s",
+          "updatedAt": 1796018782
         },
         {
           "Name": "ZOTAC RTX 5070",
@@ -7073,8 +7078,8 @@
         {
           "Name": "ZOTAC RTX 5070 12GB",
           "storeName": "Zicomputer",
-          "price": 310000.0,
-          "previousprice": 285000.0,
+          "price": 315000.0,
+          "previousprice": 310000.0,
           "url": "https://zicomputer.com/product/zotac-gaming-geforce-rtx-5070-solid-12gb-gddr7/",
           "availability": "available",
           "tdp": 250.0,
@@ -7084,7 +7089,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "192-bit",
           "bandwidth": "672 GB/s",
-          "updatedAt": 1794982075
+          "updatedAt": 1796018797
         },
         {
           "Name": "ZOTAC RTX 5070 12GB",
@@ -7288,8 +7293,8 @@
         {
           "Name": "ASUS RTX 5070 12GB",
           "storeName": "Zicomputer",
-          "price": 310000.0,
-          "previousprice": 290000.0,
+          "price": 330000.0,
+          "previousprice": 310000.0,
           "url": "https://zicomputer.com/product/asus-prime-rtx-5070-12gb-white-oc/",
           "availability": "available",
           "tdp": 250,
@@ -7299,7 +7304,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "192-bit",
           "bandwidth": "672 GB/s",
-          "updatedAt": 1793167952
+          "updatedAt": 1796018843
         },
         {
           "Name": "MANLI RTX 5070 12GB",
@@ -7334,8 +7339,8 @@
         {
           "Name": "GIGABYTE RTX 5070 12GB",
           "storeName": "Zicomputer",
-          "price": 230000.0,
-          "previousprice": null,
+          "price": 315000.0,
+          "previousprice": 230000.0,
           "url": "https://zicomputer.com/product/gigabyte-nvidia-rtx-5070-eagle-oc-sff-12gb/",
           "availability": "not available",
           "tdp": 250,
@@ -7344,7 +7349,8 @@
           "memorySize": "12 GB",
           "memoryType": "GDDR7",
           "memoryBus": "192-bit",
-          "bandwidth": "672 GB/s"
+          "bandwidth": "672 GB/s",
+          "updatedAt": 1796018850
         },
         {
           "Name": "GIGABYTE RTX 5070 12GB",
@@ -7636,8 +7642,8 @@
         {
           "Name": "ASUS RX 9070 16GB",
           "storeName": "Zicomputer",
-          "price": 265000.0,
-          "previousprice": 245000.0,
+          "price": 270000.0,
+          "previousprice": 265000.0,
           "url": "https://zicomputer.com/product/asus-prime-radeon-rx-9070-16gb-oc/",
           "availability": "not available",
           "tdp": 220,
@@ -7647,7 +7653,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "256-bit",
           "bandwidth": "576 GB/s",
-          "updatedAt": 1795508409
+          "updatedAt": 1796018897
         }
       ]
     },
@@ -7794,8 +7800,8 @@
         {
           "Name": "SAPPHIRE RX 9070 XT 16GB",
           "storeName": "Zicomputer",
-          "price": 280000.0,
-          "previousprice": null,
+          "price": 315000.0,
+          "previousprice": 280000.0,
           "url": "https://zicomputer.com/product/sapphire-pulse-rx-9070-xt-16gb-graphics-card/",
           "availability": "not available",
           "tdp": 304,
@@ -7804,7 +7810,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR6",
           "memoryBus": "256-bit",
-          "bandwidth": "640 GB/s"
+          "bandwidth": "640 GB/s",
+          "updatedAt": 1796018916
         },
         {
           "Name": "GIGABYTE RX 9070 XT 16GB",
@@ -7871,8 +7878,8 @@
         {
           "Name": "ASUS RX 9070 XT 16GB",
           "storeName": "Zicomputer",
-          "price": 280000.0,
-          "previousprice": null,
+          "price": 325000.0,
+          "previousprice": 280000.0,
           "url": "https://zicomputer.com/product/asus-prime-radeon-rx-9070-xt-16gb-oc/",
           "availability": "not available",
           "tdp": 304,
@@ -7881,7 +7888,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR6",
           "memoryBus": "256-bit",
-          "bandwidth": "640 GB/s"
+          "bandwidth": "640 GB/s",
+          "updatedAt": 1796018923
         },
         {
           "Name": "ASUS RX 9070 XT 16GB",
@@ -8243,8 +8251,8 @@
         {
           "Name": "MSI RTX 5070 TI 16GB",
           "storeName": "Zicomputer",
-          "price": 360000.0,
-          "previousprice": null,
+          "price": 440000.0,
+          "previousprice": 360000.0,
           "url": "https://zicomputer.com/product/msi-geforce-rtx-5070-ti-16g-ventus-3x-oc/",
           "availability": "not available",
           "tdp": 300,
@@ -8253,7 +8261,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "896 GB/s"
+          "bandwidth": "896 GB/s",
+          "updatedAt": 1796018977
         },
         {
           "Name": "MSI RTX 5070 TI 16GB",
@@ -8273,8 +8282,8 @@
         {
           "Name": "ZOTAC RTX 5070 TI 16GB",
           "storeName": "Zicomputer",
-          "price": 325000.0,
-          "previousprice": null,
+          "price": 450000.0,
+          "previousprice": 325000.0,
           "url": "https://zicomputer.com/product/zotac-rtx-5070-ti-solid-sff/",
           "availability": "not available",
           "tdp": 300,
@@ -8283,7 +8292,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "896 GB/s"
+          "bandwidth": "896 GB/s",
+          "updatedAt": 1796018979
         },
         {
           "Name": "ZOTAC RTX 5070 TI 16GB",
@@ -8349,8 +8359,8 @@
         {
           "Name": "MSI RTX 5070 TI 16GB",
           "storeName": "Zicomputer",
-          "price": 350000.0,
-          "previousprice": null,
+          "price": 460000.0,
+          "previousprice": 350000.0,
           "url": "https://zicomputer.com/product/msi-geforce-rtx-5070-ti-16gb-shadow-3x-oc/",
           "availability": "not available",
           "tdp": 300,
@@ -8359,7 +8369,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "896 GB/s"
+          "bandwidth": "896 GB/s",
+          "updatedAt": 1796018986
         },
         {
           "Name": "MSI RTX 5070 TI 16GB",
@@ -8487,8 +8498,8 @@
         {
           "Name": "ASUS TUF RTX 5070 TI 16GB",
           "storeName": "Zicomputer",
-          "price": 440000.0,
-          "previousprice": 415000.0,
+          "price": 470000.0,
+          "previousprice": 440000.0,
           "url": "https://zicomputer.com/product/asus-tuf-gaming-rtx-5070-ti-16gb/",
           "availability": "available",
           "tdp": 300,
@@ -8498,7 +8509,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
           "bandwidth": "896 GB/s",
-          "updatedAt": 1793258062
+          "updatedAt": 1796019048
         },
         {
           "Name": "ASUS TUF RTX 5070 TI 16GB",
@@ -8863,8 +8874,8 @@
         {
           "Name": "ZOTAC RTX 5080 16GB",
           "storeName": "Zicomputer",
-          "price": 420000.0,
-          "previousprice": null,
+          "price": 700000.0,
+          "previousprice": 420000.0,
           "url": "https://zicomputer.com/product/zotac-rtx-5080-solid-graphics-card/",
           "availability": "not available",
           "tdp": 360,
@@ -8873,7 +8884,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "960 GB/s"
+          "bandwidth": "960 GB/s",
+          "updatedAt": 1796019068
         },
         {
           "Name": "ZOTAC RTX 5080 16GB",
@@ -8956,8 +8968,8 @@
         {
           "Name": "ASUS PRIME RTX 5080 16GB",
           "storeName": "Zicomputer",
-          "price": 530000.0,
-          "previousprice": null,
+          "price": 700000.0,
+          "previousprice": 530000.0,
           "url": "https://zicomputer.com/product/asus-prime-rtx-5080-16gb/",
           "availability": "not available",
           "tdp": 360,
@@ -8966,7 +8978,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "960 GB/s"
+          "bandwidth": "960 GB/s",
+          "updatedAt": 1796019078
         },
         {
           "Name": "PNY RTX 5080 16GB",
@@ -9122,8 +9135,8 @@
         {
           "Name": "ZOTAC RTX 5080 16GB",
           "storeName": "Zicomputer",
-          "price": 495000.0,
-          "previousprice": null,
+          "price": 710000.0,
+          "previousprice": 495000.0,
           "url": "https://zicomputer.com/product/zotac-rtx-5080-amp-extreme-infinity/",
           "availability": "available",
           "tdp": 360,
@@ -9132,13 +9145,14 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "960 GB/s"
+          "bandwidth": "960 GB/s",
+          "updatedAt": 1796019119
         },
         {
           "Name": "Asus Rog Astral RTX 5080 16GB",
           "storeName": "Zicomputer",
-          "price": 600000.0,
-          "previousprice": null,
+          "price": 800000.0,
+          "previousprice": 600000.0,
           "url": "https://zicomputer.com/product/rog-strix-astral-rtx-5080-white/",
           "availability": "available",
           "tdp": 360,
@@ -9147,7 +9161,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "960 GB/s"
+          "bandwidth": "960 GB/s",
+          "updatedAt": 1796019121
         },
         {
           "Name": "Asus ROG Astral  RTX 5080 16GB ",
@@ -9334,8 +9349,8 @@
         {
           "Name": "MSI RTX 5090 32GB",
           "storeName": "Zicomputer",
-          "price": 1300000.0,
-          "previousprice": null,
+          "price": 2450000.0,
+          "previousprice": 1300000.0,
           "url": "https://zicomputer.com/product/msi-geforce-rtx-5090-32g-ventus-3x-oc/",
           "availability": "not available",
           "tdp": 575,
@@ -9344,7 +9359,8 @@
           "memorySize": "32 GB",
           "memoryType": "GDDR7",
           "memoryBus": "512-bit",
-          "bandwidth": "1792 GB/s"
+          "bandwidth": "1792 GB/s",
+          "updatedAt": 1796019131
         },
         {
           "Name": "GIGABYTE RTX 5090 32GB",
