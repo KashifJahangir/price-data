@@ -15145,8 +15145,8 @@
         {
           "Name": "MSI Pro Z790-P Wifi DDR5 Intel 12/13th Gen ATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 67999.0,
-          "previousprice": null,
+          "price": 71999.0,
+          "previousprice": 67999.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-z790-p-wifi-ddr5-atx-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -15155,7 +15155,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "5333+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 5.0",
-          "powerConnectors": "24-pin + 8-pin (or 8+4)"
+          "powerConnectors": "24-pin + 8-pin (or 8+4)",
+          "updatedAt": 1796133464
         },
         {
           "Name": "MSI PRO Z790-P DDR5 WIFI LGA 1700 Intel Motherboard",
@@ -15228,8 +15229,8 @@
         {
           "Name": "MSI Pro B760M-E DDR5 Intel 12/13/14th Gen microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 29499.0,
-          "previousprice": null,
+          "price": 31499.0,
+          "previousprice": 29499.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-b760m-e-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -15238,7 +15239,8 @@
           "Maximum Capacity": "192 GB",
           "Maximum Speed": "6800+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796133475
         },
         {
           "Name": "MSI PRO B760M-E Motherboard, LGA 1700, DDR5 6400+MHz OC",
@@ -15325,8 +15327,8 @@
         {
           "Name": "MSI Pro B760M-E DDR4 Intel 12/13th Gen microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 29499.0,
-          "previousprice": null,
+          "price": 31499.0,
+          "previousprice": 29499.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-b760m-e-ddr4-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -15335,7 +15337,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "5333+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796133487
         },
         {
           "Name": "MSI PRO B760M-E DDR4 LGA 1700 Motherboard",
@@ -16060,7 +16063,7 @@
           "price": 23500.0,
           "previousprice": 24000.0,
           "url": "https://amdhouse.pk/product/colorful-battle-ax-b550m-d-pro-v14-new-in-10-months-warranty/",
-          "availability": "available",
+          "availability": "not available",
           "CPU Socket": "AM4",
           "Chipset Model": "B550",
           "Memory Generation": "DDR4",
@@ -16177,8 +16180,8 @@
         {
           "Name": "MSI B450M-A Pro Max II ProSeries Motherboard (mATX, Supports AMD 5000/4000/3000/2000/1000 Series AM4 Processors, M.2, SATA 6G, USB 3.2 Gen 1, DDR4, HDMI/DVI, 2.5Gbps LAN)",
           "storeName": "Junaid Tech",
-          "price": 22499.0,
-          "previousprice": null,
+          "price": 22999.0,
+          "previousprice": 22499.0,
           "url": "https://www.junaidtech.pk/product/msi-b450m-a-pro-max-ii-motherboard",
           "availability": "available",
           "CPU Socket": "AM4",
@@ -16187,7 +16190,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "3466+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 3.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796133596
         },
         {
           "Name": "MSI B450M-A PRO MAX II DDR4 AM4 Micro-ATX, Motherboard",
@@ -16644,8 +16648,8 @@
         {
           "Name": "MSI B650M Project Zero Gaming Motherboard (AMD Ryzen 9000/8000/7000 Series Processors, AM5, DDR5, PCIe 4.0, M.2 Slots, SATA 6Gb/s, USB 3.2 Gen 2, HDMI/DP, Wi-Fi 6E, Bluetooth 5.3, 2.5Gbps LAN, mATX)",
           "storeName": "Junaid Tech",
-          "price": 58499.0,
-          "previousprice": null,
+          "price": 61999.0,
+          "previousprice": 58499.0,
           "url": "https://www.junaidtech.pk/product/msi-b650m-project-zero-gaming-motherboard",
           "availability": "available",
           "CPU Socket": "AM5",
@@ -16654,7 +16658,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "6400+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796133651
         },
         {
           "Name": "MSI B650M Project Zero M-ATX AM5 DDR5 Gaming Motherboard",
@@ -17193,8 +17198,8 @@
         {
           "Name": "GIGABYTE B650M GAMING WIFI AMD AM5",
           "storeName": "Zicomputer",
-          "price": 35500.0,
-          "previousprice": null,
+          "price": 38000.0,
+          "previousprice": 35500.0,
           "url": "https://zicomputer.com/product/gigabyte-b650m-gaming-wifi-micro-atx-motherboard/",
           "availability": "available",
           "CPU Socket": "AM5",
@@ -17203,7 +17208,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "6400+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796133738
         },
         {
           "Name": "MSI B650M Gaming Wifi DDR5 AMD AM5 microATX Motherboard",
@@ -18344,8 +18350,8 @@
         {
           "Name": "MSI A520M-A PRO AMD AM4 microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 20499.0,
-          "previousprice": null,
+          "price": 24499.0,
+          "previousprice": 20499.0,
           "url": "https://www.junaidtech.pk/product/msi-a520m-a-pro-amd-am4-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "AM4",
@@ -18354,7 +18360,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "5100+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 3.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796133948
         },
         {
           "Name": "MSI A520M-A PRO AM4 AMD A520 SATA 6Gb/s USB 3.0 Micro ATX AMD Motherboard",
@@ -18651,7 +18658,7 @@
           "price": 32000.0,
           "previousprice": null,
           "url": "https://amdhouse.pk/product/gigabyte-b550m-aorus-elite-matx-motherboard-am4/",
-          "availability": "not available",
+          "availability": "available",
           "CPU Socket": "AM4",
           "Chipset Model": "B550",
           "Memory Generation": "DDR4",
@@ -19787,8 +19794,8 @@
         {
           "Name": "MSI Pro H610M-S Motherboard, Micro-ATX - Supports Intel Core 14th, 13th and 12th Gen Processors, LGA 1700 - DDR5 Memory Boost 5600MHz/MAX, PCIe 4.0 x16 Slot, M.2 Gen3 Slot",
           "storeName": "Junaid Tech",
-          "price": 23999.0,
-          "previousprice": null,
+          "price": 24499.0,
+          "previousprice": 23999.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-h610ms-motherboard-ddr5",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -19797,7 +19804,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "4800 MHz",
           "PCIe Slot Generation": "PCIe 4.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134106
         },
         {
           "Name": "MSI PRO H610M-S Motherboard Micro-ATX – Supports Intel Core 14th 13th and 12th Gen Processors LGA 1700 – DDR5 Memory Boost 5600MHz/MAX PCIe 4.0 x16 Slot M.2 Gen3 Slot",
@@ -19825,8 +19833,8 @@
         {
           "Name": "MSI Pro H610M-S DDR4 Intel 12/13/14th Gen microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 23999.0,
-          "previousprice": null,
+          "price": 24499.0,
+          "previousprice": 23999.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-h610m-s-ddr4-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -19835,7 +19843,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "3200 MHz",
           "PCIe Slot Generation": "PCIe 4.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134109
         },
         {
           "Name": "MSI PRO H610M-S DDR4 M-ATX LGA 1700 Gaming Motherboard",
@@ -20286,8 +20295,8 @@
         {
           "Name": "MSI B550M-A Pro AMD AM4 microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 27499.0,
-          "previousprice": null,
+          "price": 29799.0,
+          "previousprice": 27499.0,
           "url": "https://www.junaidtech.pk/product/msi-b550m-a-pro-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "AM4",
@@ -20296,7 +20305,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "5100+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134203
         },
         {
           "Name": "MSI PRO B550M-A PRO AM4 AMD B550 Micro ATX AMD Motherboard",
@@ -20646,8 +20656,8 @@
         {
           "Name": "MSI Pro A620AM-B EVO DDR5 AMD AM5 microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 29899.0,
-          "previousprice": null,
+          "price": 31499.0,
+          "previousprice": 29899.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-a620amb-evo-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "AM5",
@@ -20656,7 +20666,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "6000+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134287
         },
         {
           "Name": "MSI PRO A620AM-B EVO Motherboard, Socket AM5, AMD A620A Chipset, DDR5 6800+MT/s OC, PCIe 4.0 x16, Gen 4 x4 M.2, 2.5G LAN, mATX",
@@ -20736,8 +20747,8 @@
         {
           "Name": "MSI Pro B650M-B DDR5 AMD AM5 microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 30999.0,
-          "previousprice": null,
+          "price": 32499.0,
+          "previousprice": 30999.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-b650m-b-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "AM5",
@@ -20746,7 +20757,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "6400+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134315
         },
         {
           "Name": "MSI PRO B650M-B DDR5 AM5  NEW",
@@ -21290,8 +21302,8 @@
         {
           "Name": "MSI Pro B760M-P DDR4 ProSeries Motherboard (Supports 12th/13th/14th Gen Intel Processors, LGA 1700, DDR4, PCIe 4.0, M.2, USB 3.2 Gen2, HDMI/DP, mATX)",
           "storeName": "Junaid Tech",
-          "price": 34999.0,
-          "previousprice": 35999.0,
+          "price": 38499.0,
+          "previousprice": 34999.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-b760m-p-ddr4-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -21301,7 +21313,7 @@
           "Maximum Speed": "5333+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
           "powerConnectors": "24-pin + 8-pin",
-          "updatedAt": 1793803693
+          "updatedAt": 1796134379
         },
         {
           "Name": "MSI Pro B760M-P M-ATX LGA1700 DDR4 Gaming Motherboard",
@@ -21359,8 +21371,8 @@
         {
           "Name": "MSI Pro B760M-P DDR5 Intel 12/13/14th Gen microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 35499.0,
-          "previousprice": 35999.0,
+          "price": 38499.0,
+          "previousprice": 35499.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-b760m-p-ddr5-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -21370,7 +21382,7 @@
           "Maximum Speed": "6800+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
           "powerConnectors": "24-pin + 8-pin",
-          "updatedAt": 1793803702
+          "updatedAt": 1796134387
         },
         {
           "Name": "PRO B760M-P DDR5 Motherboard  MSI Intel LGA1700 Board",
@@ -21702,8 +21714,8 @@
         {
           "Name": "MSI B760M Bomber Wifi DDR5 Motheboard",
           "storeName": "Junaid Tech",
-          "price": 39499.0,
-          "previousprice": null,
+          "price": 42499.0,
+          "previousprice": 39499.0,
           "url": "https://www.junaidtech.pk/product/msi-b760m-bomber-wifi-microatx-motheboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -21712,7 +21724,8 @@
           "Maximum Capacity": "192 GB",
           "Maximum Speed": "6800+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134418
         },
         {
           "Name": "MSI B760M BOMBER WIFI DDR5 Motherboard",
@@ -21897,8 +21910,8 @@
         {
           "Name": "MSI B760M Gaming Plus Wifi DDR5 Intel 12/13/14th Gen microATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 48499.0,
-          "previousprice": null,
+          "price": 55999.0,
+          "previousprice": 48499.0,
           "url": "https://www.junaidtech.pk/product/msi-b760m-gaming-plus-wifi-microatx-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -21907,7 +21920,8 @@
           "Maximum Capacity": "192 GB",
           "Maximum Speed": "6800+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134441
         },
         {
           "Name": "MSI B760M Gaming Plus WiFi Motherboard",
@@ -22254,8 +22268,8 @@
         {
           "Name": "MSI B760M Project Zero Gaming Motherboard (Support 14th/13th/12th Gen Intel Processors, LGA 1700, DDR5, PCIe 5.0, M.2 Slots, 2.5Gbps LAN, USB 3.2 Gen2, HDMI/DP, Wi-Fi 6E, Bluetooth 5.3, mATX)",
           "storeName": "Junaid Tech",
-          "price": 54999.0,
-          "previousprice": null,
+          "price": 58499.0,
+          "previousprice": 54999.0,
           "url": "https://www.junaidtech.pk/product/msi-b760m-project-zero-gaming-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -22264,7 +22278,8 @@
           "Maximum Capacity": "128 GB",
           "Maximum Speed": "5333+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134479
         },
         {
           "Name": "MSI B760M Project Zero ATX LGA1700 DDR5 Gaming Motherboard",
@@ -22769,10 +22784,10 @@
         {
           "Name": "MSI PRO B650-S WIFI ATX AM5 DDR5 Gaming Motherboard",
           "storeName": "RB Tech N Games",
-          "price": 53499.0,
-          "previousprice": 51499.0,
+          "price": 52499.0,
+          "previousprice": 53499.0,
           "url": "https://rbtechngames.com/shop-2/computers/motherboards/msi-pro-b650-s-wifi-atx-am5-ddr5-gaming-motherboard/",
-          "availability": "not available",
+          "availability": "available",
           "CPU Socket": "AM5",
           "Chipset Model": "B650",
           "Memory Generation": "DDR5",
@@ -22780,7 +22795,7 @@
           "Maximum Speed": "6400+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 4.0 / 5.0",
           "powerConnectors": "24-pin + 8-pin",
-          "updatedAt": 1793803846
+          "updatedAt": 1796134528
         },
         {
           "Name": "MSI PRO B650-S WIFI AM5 AMD B650 Ryzen 7000 DDR5 ATX Motherboard",
@@ -23046,17 +23061,18 @@
         {
           "Name": "MSI Pro B850-S Wifi6E Motherboard",
           "storeName": "Junaid Tech",
-          "price": 59999.0,
-          "previousprice": null,
+          "price": 58499.0,
+          "previousprice": 59999.0,
           "url": "https://www.junaidtech.pk/product/msi-pro-b850s-wifi6e-motherboard",
-          "availability": "not available",
+          "availability": "available",
           "CPU Socket": "AM5",
           "Chipset Model": "B850",
           "Memory Generation": "DDR5",
           "Maximum Capacity": "256 GB",
           "Maximum Speed": "7200+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 5.0",
-          "powerConnectors": "24-pin + 8-pin"
+          "powerConnectors": "24-pin + 8-pin",
+          "updatedAt": 1796134554
         },
         {
           "Name": "MSI PRO B850-S WIFI6E ATX AM5 DDR5 Gaming Motherboard",
@@ -24111,8 +24127,8 @@
         {
           "Name": "MSI Z790 Gaming Plus Wifi DDR5 Intel 12/13/14th Gen ATX Motherboard",
           "storeName": "Junaid Tech",
-          "price": 72499.0,
-          "previousprice": null,
+          "price": 76999.0,
+          "previousprice": 72499.0,
           "url": "https://www.junaidtech.pk/product/msi-z790-gaming-plus-wifi-atx-motherboard",
           "availability": "available",
           "CPU Socket": "LGA1700",
@@ -24121,7 +24137,8 @@
           "Maximum Capacity": "192 GB",
           "Maximum Speed": "7800+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 5.0",
-          "powerConnectors": "24-pin + 8-pin (or 8+4)"
+          "powerConnectors": "24-pin + 8-pin (or 8+4)",
+          "updatedAt": 1796134655
         },
         {
           "Name": "MSI Z790 Gaming Plus WiFi ATX LGA1700 DDR5 Gaming Motherboard",
@@ -25958,8 +25975,8 @@
         {
           "Name": "MSI X870E Gaming Plus WiFi Motherboard",
           "storeName": "Junaid Tech",
-          "price": 100499.0,
-          "previousprice": 98999.0,
+          "price": 104999.0,
+          "previousprice": 100499.0,
           "url": "https://www.junaidtech.pk/product/msi-x870e-gaming-plus-wifi-motherboard-atx-am5",
           "availability": "available",
           "CPU Socket": "AM5",
@@ -25969,7 +25986,7 @@
           "Maximum Speed": "8000+ MHz (OC)",
           "PCIe Slot Generation": "PCIe 5.0",
           "powerConnectors": "24-pin + 8-pin (or 8+4)",
-          "updatedAt": 1793804155
+          "updatedAt": 1796134837
         },
         {
           "Name": "MSI X870E Gaming Plus WiFi ATX AM5 DDR5 Motherboard",
