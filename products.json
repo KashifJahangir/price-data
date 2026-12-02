@@ -9768,8 +9768,8 @@
         {
           "Name": "RYZEN 5 5600XT",
           "storeName": "RB Tech N Games",
-          "price": 38499.0,
-          "previousprice": 39499.0,
+          "price": 37499.0,
+          "previousprice": 38499.0,
           "url": "https://rbtechngames.com/shop-2/computers/processors/amd-ryzen-5-5600xt-am4-desktop-processor-tray/",
           "availability": "available",
           "Socket": "AM4",
@@ -9778,7 +9778,7 @@
           "TDP": "65W",
           "PCI-Express": "PCIe 4.0",
           "Memory Support": "DDR4-3200",
-          "updatedAt": 1793615895
+          "updatedAt": 1796241081
         }
       ]
     },
@@ -9793,7 +9793,7 @@
           "price": 60000.0,
           "previousprice": 56000.0,
           "url": "https://amdhouse.pk/product/amd-ryzen-5-5500x3d-chip-new-in-10-months-warranty/",
-          "availability": "available",
+          "availability": "not available",
           "Socket": "AM4",
           "Foundry": "AMD",
           "Frequency": "3.0 GHz / 4.0 GHz",
@@ -10257,8 +10257,8 @@
         {
           "Name": "RYZEN 9 9950X3D",
           "storeName": "Junaid Tech",
-          "price": 194999.0,
-          "previousprice": null,
+          "price": 159999.0,
+          "previousprice": 194999.0,
           "url": "https://www.junaidtech.pk/product/amd-ryzen-9-9950x3d-processor-tray",
           "availability": "available",
           "Socket": "AM5",
@@ -10266,7 +10266,8 @@
           "Frequency": "4.3 GHz / 5.7 GHz",
           "TDP": "170W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR5-5600"
+          "Memory Support": "DDR5-5600",
+          "updatedAt": 1796241200
         },
         {
           "Name": "RYZEN 9 9950X3D",
@@ -10911,8 +10912,8 @@
         {
           "Name": "RYZEN 9 9950X",
           "storeName": "Zicomputer",
-          "price": 160000.0,
-          "previousprice": 155000.0,
+          "price": 155000.0,
+          "previousprice": 160000.0,
           "url": "https://zicomputer.com/product/amd-ryzen-9-9950x-desktop-processor/",
           "availability": "available",
           "Socket": "AM5",
@@ -10921,7 +10922,7 @@
           "TDP": "170W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR5-5600",
-          "updatedAt": 1793168641
+          "updatedAt": 1796241379
         }
       ]
     },
@@ -11080,8 +11081,8 @@
         {
           "Name": "RYZEN 7 7800X3D",
           "storeName": "AMD House",
-          "price": 80500.0,
-          "previousprice": 84000.0,
+          "price": 78000.0,
+          "previousprice": 80500.0,
           "url": "https://amdhouse.pk/product/amd-ryzen-7-7800x3d-am5/",
           "availability": "available",
           "Socket": "AM5",
@@ -11090,7 +11091,7 @@
           "TDP": "120W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR5-5200",
-          "updatedAt": 1793168672
+          "updatedAt": 1796241425
         },
         {
           "Name": "RYZEN 7 7800X3D",
@@ -12439,8 +12440,8 @@
         {
           "Name": "Intel Core i5 12400F ",
           "storeName": "Zicomputer",
-          "price": 38000.0,
-          "previousprice": null,
+          "price": 36000.0,
+          "previousprice": 38000.0,
           "url": "https://zicomputer.com/product/intel-core-i5-12400f-tray-cpu-processor/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -12448,7 +12449,8 @@
           "Frequency": "2.5 GHz / 4.4 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-4800"
+          "Memory Support": "DDR4-3200 / DDR5-4800",
+          "updatedAt": 1796241789
         },
         {
           "Name": "Core-i5 12400F ",
@@ -12517,8 +12519,8 @@
         {
           "Name": "Intel Core i5 13400F ",
           "storeName": "Zicomputer",
-          "price": 46000.0,
-          "previousprice": null,
+          "price": 38000.0,
+          "previousprice": 46000.0,
           "url": "https://zicomputer.com/product/intel-core-i5-13400f-tray-cpu-processor/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -12526,7 +12528,8 @@
           "Frequency": "2.5 GHz / 4.6 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-4800"
+          "Memory Support": "DDR4-3200 / DDR5-4800",
+          "updatedAt": 1796241824
         },
         {
           "Name": "Intel Core-i5 13400F ",
@@ -12742,8 +12745,8 @@
         {
           "Name": "CORE I5 14400F",
           "storeName": "Zicomputer",
-          "price": 49500.0,
-          "previousprice": null,
+          "price": 40500.0,
+          "previousprice": 49500.0,
           "url": "https://zicomputer.com/product/intel-core-i5-14400f-tray-cpu-processor/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -12751,7 +12754,8 @@
           "Frequency": "2.5 GHz / 4.7 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-4800"
+          "Memory Support": "DDR4-3200 / DDR5-4800",
+          "updatedAt": 1796241904
         }
       ]
     },
@@ -12827,16 +12831,17 @@
         {
           "Name": "CORE I7 12700KF",
           "storeName": "Zicomputer",
-          "price": 78000.0,
-          "previousprice": null,
+          "price": 67000.0,
+          "previousprice": 78000.0,
           "url": "https://zicomputer.com/product/intel-core-i7-12700kf-tray-cpu-processor/",
-          "availability": "not available",
+          "availability": "available",
           "Socket": "LGA1700",
           "Foundry": "Intel",
           "Frequency": "3.6 GHz / 5.0 GHz",
           "TDP": "125W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-4800"
+          "Memory Support": "DDR4-3200 / DDR5-4800",
+          "updatedAt": 1796241916
         }
       ]
     },
@@ -12988,16 +12993,17 @@
         {
           "Name": "CORE I5 14600KF",
           "storeName": "Zicomputer",
-          "price": 67000.0,
-          "previousprice": null,
+          "price": 65000.0,
+          "previousprice": 67000.0,
           "url": "https://zicomputer.com/product/intel-core-i5-14600kf-box-cpu-processor/",
-          "availability": "not available",
+          "availability": "available",
           "Socket": "LGA1700",
           "Foundry": "Intel",
           "Frequency": "3.5 GHz / 5.3 GHz",
           "TDP": "125W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-5600"
+          "Memory Support": "DDR4-3200 / DDR5-5600",
+          "updatedAt": 1796241938
         },
         {
           "Name": "Core-i5 14600KF ",
@@ -13170,16 +13176,17 @@
         {
           "Name": "CORE I5-14600K",
           "storeName": "Zicomputer",
-          "price": 79000.0,
-          "previousprice": null,
+          "price": 70000.0,
+          "previousprice": 79000.0,
           "url": "https://zicomputer.com/product/intel-core-i5-14600k-desktop-processor-tray/",
-          "availability": "not available",
+          "availability": "available",
           "Socket": "LGA1700",
           "Foundry": "Intel",
           "Frequency": "3.5 GHz / 5.3 GHz",
           "TDP": "125W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-5600"
+          "Memory Support": "DDR4-3200 / DDR5-5600",
+          "updatedAt": 1796241984
         }
       ]
     },
@@ -13626,16 +13633,17 @@
         {
           "Name": "CORE I7-14700KF",
           "storeName": "Zicomputer",
-          "price": 108000.0,
-          "previousprice": null,
+          "price": 95000.0,
+          "previousprice": 108000.0,
           "url": "https://zicomputer.com/product/intel-core-i7-14700kf-tray-processor/",
-          "availability": "not available",
+          "availability": "available",
           "Socket": "LGA1700",
           "Foundry": "Intel",
           "Frequency": "3.4 GHz / 5.6 GHz",
           "TDP": "125W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-5600"
+          "Memory Support": "DDR4-3200 / DDR5-5600",
+          "updatedAt": 1796242085
         },
         {
           "Name": "Intel Core i7 processor 14700KF ",
@@ -13668,8 +13676,8 @@
         {
           "Name": "CORE I7 14700KF",
           "storeName": "Zicomputer",
-          "price": 108000.0,
-          "previousprice": null,
+          "price": 100000.0,
+          "previousprice": 108000.0,
           "url": "https://zicomputer.com/product/intel-core-i7-14700kf-desktop-processor/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -13677,7 +13685,8 @@
           "Frequency": "3.4 GHz / 5.6 GHz",
           "TDP": "125W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-5600"
+          "Memory Support": "DDR4-3200 / DDR5-5600",
+          "updatedAt": 1796242116
         }
       ]
     },
@@ -13850,8 +13859,8 @@
         {
           "Name": "Intel Core i7 14700 ",
           "storeName": "Zicomputer",
-          "price": 110000.0,
-          "previousprice": null,
+          "price": 95000.0,
+          "previousprice": 110000.0,
           "url": "https://zicomputer.com/product/intel-core-i7-14700-tray-cpu-processor/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -13859,7 +13868,8 @@
           "Frequency": "2.1 GHz / 5.4 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-5600"
+          "Memory Support": "DDR4-3200 / DDR5-5600",
+          "updatedAt": 1796242161
         }
       ]
     },
@@ -13913,8 +13923,8 @@
         {
           "Name": "Intel Core i7 14700K ",
           "storeName": "Zicomputer",
-          "price": 118000.0,
-          "previousprice": null,
+          "price": 110000.0,
+          "previousprice": 118000.0,
           "url": "https://zicomputer.com/product/intel-core-i7-14700k-box-cpu-processor/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -13922,7 +13932,8 @@
           "Frequency": "3.4 GHz / 5.6 GHz",
           "TDP": "125W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR4-3200 / DDR5-5600"
+          "Memory Support": "DDR4-3200 / DDR5-5600",
+          "updatedAt": 1796242191
         }
       ]
     },
