@@ -39230,8 +39230,8 @@
         {
           "Name": "Lexar NQ780 M.2 2280 PCIe Gen 4 NVMe SSD ",
           "storeName": "RB Tech N Games",
-          "price": 26499.0,
-          "previousprice": null,
+          "price": 24999.0,
+          "previousprice": 26499.0,
           "url": "https://rbtechngames.com/shop-2/computers/storage/lexar-nq780-m-2-2280-pcie-gen-4-nvme-ssd-1tb-2tb-4tb/",
           "availability": "available",
           "Interface": "PCIe",
@@ -39239,7 +39239,8 @@
           "Capacity": "1 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "5000-7000 MB/s",
-          "Sequential Write": "4000-6500 MB/s"
+          "Sequential Write": "4000-6500 MB/s",
+          "updatedAt": 1796388253
         },
         {
           "Name": "Lexar NQ780 1TB Gen4 NVMe M.2 SSD",
@@ -43705,8 +43706,8 @@
         {
           "Name": "ADATA SU650 1TB 2.5″ SATA III 3D NAND Internal Solid State Drive (SSD)",
           "storeName": "RB Tech N Games",
-          "price": 39999.0,
-          "previousprice": null,
+          "price": 34499.0,
+          "previousprice": 39999.0,
           "url": "https://rbtechngames.com/shop-2/computers/storage/adata-su650-1tb-2-5-sata-iii-3d-nand-internal-solid-state-drive-ssd/",
           "availability": "available",
           "Interface": "SATA",
@@ -43714,7 +43715,8 @@
           "Capacity": "1 TB",
           "Form Factor": "2.5-inch",
           "Sequential Read": "500-550 MB/s",
-          "Sequential Write": "450-520 MB/s"
+          "Sequential Write": "450-520 MB/s",
+          "updatedAt": 1796390902
         },
         {
           "Name": "ADATA Ultimate SU650 1TB 2.5″ SATA SSD",
