@@ -30615,16 +30615,16 @@
         {
           "Name": "CORSAIR VENGEANCE 32GB DDR5 6000MHz",
           "storeName": "Zicomputer",
-          "price": 165000.0,
-          "previousprice": 128000.0,
+          "price": 160000.0,
+          "previousprice": 165000.0,
           "url": "https://zicomputer.com/product/corsair-vengeance-32gb-ddr5-6000mhz/",
-          "availability": "not available",
+          "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "DIMM (Desktop)",
           "Clock Speed": "6000 MHz",
           "Maximum Capacity": "32 GB",
           "Maximum Speed": "6000 MHz",
-          "updatedAt": 1795238513
+          "updatedAt": 1796340526
         },
         {
           "Name": "CORSAIR VENGEANCE RGB 32GB DDR5 6000MHz ",
@@ -30676,8 +30676,8 @@
         {
           "Name": "XPG Lancer Blade RGB 32GB DDR5 6000MHz ",
           "storeName": "RB Tech N Games",
-          "price": 184999.0,
-          "previousprice": 174999.0,
+          "price": 177499.0,
+          "previousprice": 184999.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/xpg-lancer-blade-rgb-32gb-ddr5-6000mhz-cl36-2x16gb-desktop-memory/",
           "availability": "available",
           "Memory Generation": "DDR5",
@@ -30685,7 +30685,7 @@
           "Clock Speed": "6000 MHz",
           "Maximum Capacity": "32 GB",
           "Maximum Speed": "6000 MHz",
-          "updatedAt": 1795238525
+          "updatedAt": 1796340560
         },
         {
           "Name": "G.SKILL Trident Z5 RGB Series 32GB (2 x 16GB) 6400MHz ",
@@ -30861,8 +30861,8 @@
         {
           "Name": "LANCER RGB 32GB 6000MHz",
           "storeName": "Zicomputer",
-          "price": 160000.0,
-          "previousprice": 150000.0,
+          "price": 165000.0,
+          "previousprice": 160000.0,
           "url": "https://zicomputer.com/product/lancer-rgb-32gb-ddr5-6000mhz/",
           "availability": "available",
           "Memory Generation": "DDR5",
@@ -30870,7 +30870,7 @@
           "Clock Speed": "6000 MHz",
           "Maximum Capacity": "32 GB",
           "Maximum Speed": "6000 MHz",
-          "updatedAt": 1795238530
+          "updatedAt": 1796340565
         }
       ]
     },
@@ -30975,8 +30975,8 @@
         {
           "Name": "XPG D35G 32GB DDR4 3200MHz RAM Dual-Channel",
           "storeName": "Zicomputer",
-          "price": 75000.0,
-          "previousprice": 65000.0,
+          "price": 65000.0,
+          "previousprice": 75000.0,
           "url": "https://zicomputer.com/product/xpg-d35g-32gb-ddr4-3200mhz-dual-channel/",
           "availability": "available",
           "Memory Generation": "DDR4",
@@ -30984,7 +30984,7 @@
           "Clock Speed": "3200 MHz",
           "Maximum Capacity": "32 GB",
           "Maximum Speed": "3200 MHz",
-          "updatedAt": 1795238542
+          "updatedAt": 1796340620
         }
       ]
     },
@@ -31076,8 +31076,8 @@
         {
           "Name": "Lexar 16GB DDR5 5600MHz",
           "storeName": "Zicomputer",
-          "price": 75000.0,
-          "previousprice": 68000.0,
+          "price": 70000.0,
+          "previousprice": 75000.0,
           "url": "https://zicomputer.com/product/lexar-16gb-ddr5-5600mhz-desktop-ram/",
           "availability": "available",
           "Memory Generation": "DDR5",
@@ -31085,7 +31085,7 @@
           "Clock Speed": "5600 MHz",
           "Maximum Capacity": "16 GB",
           "Maximum Speed": "5600 MHz",
-          "updatedAt": 1795238597
+          "updatedAt": 1796340697
         }
       ]
     },
@@ -31478,15 +31478,16 @@
         {
           "Name": "Adata 16GB (1x16GB) 5600MHz ",
           "storeName": "RB Tech N Games",
-          "price": 69999.0,
-          "previousprice": null,
+          "price": 67499.0,
+          "previousprice": 69999.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/adata-16gb-1x16gb-5600mhz-c46-ddr5-u-dimm-desktop-memory/",
           "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "DIMM (Desktop)",
           "Clock Speed": "5600 MHz",
           "Maximum Capacity": "16 GB",
-          "Maximum Speed": "5600 MHz"
+          "Maximum Speed": "5600 MHz",
+          "updatedAt": 1796340833
         },
         {
           "Name": "ADATA 16GB 5600MHz",
@@ -31551,15 +31552,16 @@
         {
           "Name": "Transcend JetRam 16GB (16GBx1) 5600MHZ ",
           "storeName": "RB Tech N Games",
-          "price": 69999.0,
-          "previousprice": null,
+          "price": 67499.0,
+          "previousprice": 69999.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/transcend-jetram-16gb-16gbx1-5600mhz-cl46-ddr5/",
           "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "DIMM (Desktop)",
           "Clock Speed": "5600 MHz",
           "Maximum Capacity": "16 GB",
-          "Maximum Speed": "5600 MHz"
+          "Maximum Speed": "5600 MHz",
+          "updatedAt": 1796340885
         },
         {
           "Name": "Transcend JetRam 16GB (1x16GB) 5600MHz ",
@@ -31752,15 +31754,16 @@
         {
           "Name": "Patriot Viper Venom 32GB (16*2) DDR5 6000MT/s",
           "storeName": "Zicomputer",
-          "price": 160000.0,
-          "previousprice": null,
+          "price": 165000.0,
+          "previousprice": 160000.0,
           "url": "https://zicomputer.com/product/patriot-viper-venom-32gb-ddr5-6000mt-s-cl30/",
           "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "DIMM (Desktop)",
           "Clock Speed": "6000 MHz",
           "Maximum Capacity": "32 GB",
-          "Maximum Speed": "6000 MHz"
+          "Maximum Speed": "6000 MHz",
+          "updatedAt": 1796340972
         }
       ]
     },
@@ -32016,15 +32019,16 @@
         {
           "Name": "Transcend Jetram 16GB (1x16GB) 6400Mhz ",
           "storeName": "RB Tech N Games",
-          "price": 74999.0,
-          "previousprice": null,
+          "price": 64999.0,
+          "previousprice": 74999.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/transcend-jetram-16gb-1x16gb-6400mhz-cl52-cudimm-ddr5-ram/",
           "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "DIMM (Desktop)",
           "Clock Speed": "6400 MHz",
           "Maximum Capacity": "16 GB",
-          "Maximum Speed": "6400 MHz"
+          "Maximum Speed": "6400 MHz",
+          "updatedAt": 1796341169
         },
         {
           "Name": "Transcend JetRam 16GB (1x16GB) 6400MHz ",
@@ -32318,8 +32322,8 @@
         {
           "Name": "Lexar 16GB (1x16GB) 3200MHz DDR4 Memory",
           "storeName": "RB Tech N Games",
-          "price": 34499.0,
-          "previousprice": 32499.0,
+          "price": 31999.0,
+          "previousprice": 34499.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/lexar-16gb-1x16gb-3200mhz-ddr4-memory/",
           "availability": "available",
           "Memory Generation": "DDR4",
@@ -32327,7 +32331,7 @@
           "Clock Speed": "3200 MHz",
           "Maximum Capacity": "16 GB",
           "Maximum Speed": "3200 MHz",
-          "updatedAt": 1793172609
+          "updatedAt": 1796341393
         },
         {
           "Name": "Lexar 16GB 3200 MHz",
@@ -32379,8 +32383,8 @@
         {
           "Name": "ADATA 16GB (1×16) DDR4 3200MHz ",
           "storeName": "RB Tech N Games",
-          "price": 34499.0,
-          "previousprice": 32499.0,
+          "price": 31999.0,
+          "previousprice": 34499.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/adata-16gb-1x16-ddr4-3200mhz-premier-desktop-memory-stick/",
           "availability": "available",
           "Memory Generation": "DDR4",
@@ -32388,7 +32392,7 @@
           "Clock Speed": "3200 MHz",
           "Maximum Capacity": "16 GB",
           "Maximum Speed": "3200 MHz",
-          "updatedAt": 1793172625
+          "updatedAt": 1796341445
         },
         {
           "Name": "ADATA Premier 16GB 3200MHz ",
@@ -35467,8 +35471,8 @@
         {
           "Name": "TEAMGROUP T-FORCE DELTA RGB 32GB DDR5 6400MHz ",
           "storeName": "Zicomputer",
-          "price": 165000.0,
-          "previousprice": 150000.0,
+          "price": 155000.0,
+          "previousprice": 165000.0,
           "url": "https://zicomputer.com/product/teamgroup-t-force-delta-32gb-ddr5-6400mhz-cl40/",
           "availability": "available",
           "Memory Generation": "DDR5",
@@ -35476,7 +35480,7 @@
           "Clock Speed": "6400 MHz",
           "Maximum Capacity": "32 GB",
           "Maximum Speed": "6400 MHz",
-          "updatedAt": 1795239405
+          "updatedAt": 1796342647
         }
       ]
     },
@@ -36748,8 +36752,8 @@
         {
           "Name": "Apacer 16GB DDR5 5600MHz Desktop ",
           "storeName": "Zicomputer",
-          "price": 75000.0,
-          "previousprice": 67000.0,
+          "price": 68000.0,
+          "previousprice": 75000.0,
           "url": "https://zicomputer.com/product/apacer-16gb-ddr5-5600mhz-desktop-ram-single/",
           "availability": "available",
           "Memory Generation": "DDR5",
@@ -36757,7 +36761,7 @@
           "Clock Speed": "5600 MHz",
           "Maximum Capacity": "16 GB",
           "Maximum Speed": "5600 MHz",
-          "updatedAt": 1795239693
+          "updatedAt": 1796343198
         }
       ]
     },
