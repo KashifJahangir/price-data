@@ -52493,7 +52493,7 @@
           "price": 27000.0,
           "previousprice": null,
           "url": "https://amdhouse.pk/product/thermalright-sp-850-w-80-platinum-atx-3-1-certified-psu-new-in-2-years-warranty-white/",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "850W"
         },
         {
@@ -53257,11 +53257,12 @@
         {
           "Name": "Thermalright SG-850 850W 80 Plus Gold ",
           "storeName": "RB Tech N Games",
-          "price": 24999.0,
-          "previousprice": null,
+          "price": 24499.0,
+          "previousprice": 24999.0,
           "url": "https://rbtechngames.com/shop-2/computers/power-supplies/thermalright-sg-850-850w-80-plus-gold-fully-modular-power-supply-black-white/",
           "availability": "available",
-          "Wattage": "850W"
+          "Wattage": "850W",
+          "updatedAt": 1796450164
         },
         {
           "Name": "Thermalright SG-850S 850W ",
@@ -54500,12 +54501,12 @@
         {
           "Name": "SilverStone Attis 650R 80 PLUS Bronze 650W ",
           "storeName": "RB Tech N Games",
-          "price": 15499.0,
-          "previousprice": 13499.0,
+          "price": 14499.0,
+          "previousprice": 15499.0,
           "url": "https://rbtechngames.com/shop-2/computers/power-supplies/silverstone-attis-650r-80-plus-bronze-650w-atx-3-1-power-supply/",
           "availability": "available",
           "Wattage": "650W",
-          "updatedAt": 1793854704
+          "updatedAt": 1796451066
         }
       ]
     },
@@ -60138,11 +60139,12 @@
         {
           "Name": "Super Flower ZILLION DB 750W 80+ Bronze ",
           "storeName": "AMD House",
-          "price": 15000.0,
-          "previousprice": null,
+          "price": 15500.0,
+          "previousprice": 15000.0,
           "url": "https://amdhouse.pk/product/super-flower-zillion-db-750w-80-bronze-psu-new/",
-          "availability": "not available",
-          "Wattage": "750W"
+          "availability": "available",
+          "Wattage": "750W",
+          "updatedAt": 1796454073
         },
         {
           "Name": "Super Flower Zillion DB 750W 80 Plus ",
@@ -60382,7 +60384,7 @@
           "price": 29499.0,
           "previousprice": null,
           "url": "https://rbtechngames.com/shop-2/computers/power-supplies/msi-mag-a850gl-pcie5-850w-atx-3-1-80-plus-gold-fully-modular-power-supply-white/",
-          "availability": "not available",
+          "availability": "available",
           "Wattage": "850W"
         },
         {
