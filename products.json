@@ -424,7 +424,7 @@
           "price": 28500.0,
           "previousprice": null,
           "url": "https://amdhouse.pk/product/sapphire-nitro-rx-580-8gb-used-no-box-in-2-weeks-warranty/",
-          "availability": "not available",
+          "availability": "available",
           "tdp": 185,
           "company": "AMD",
           "powerConnectors": "1x 8-pin",
@@ -3881,8 +3881,8 @@
         {
           "Name": "ZOTAC RTX 5050 8GB",
           "storeName": "RB Tech N Games",
-          "price": 132499.0,
-          "previousprice": 118999.0,
+          "price": 124999.0,
+          "previousprice": 132499.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/zotac-gaming-geforce-rtx-5050-twin-edge-8gb-graphics-card/",
           "availability": "available",
           "tdp": 130,
@@ -3892,7 +3892,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "128-bit",
           "bandwidth": "256 GB/s",
-          "updatedAt": 1794461815
+          "updatedAt": 1796537243
         },
         {
           "Name": "ZOTAC RTX 5050 8GB",
@@ -4701,8 +4701,8 @@
         {
           "Name": "ZOTAC RTX 5060 8GB",
           "storeName": "Zicomputer",
-          "price": 164000.0,
-          "previousprice": 145000.0,
+          "price": 165000.0,
+          "previousprice": 164000.0,
           "url": "https://zicomputer.com/product/zotac-gaming-geforce-rtx-5060-twin-edge-oc-8gb/",
           "availability": "available",
           "tdp": 145,
@@ -4712,7 +4712,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1794981597
+          "updatedAt": 1796537562
         },
         {
           "Name": "GIGABYTE RTX 5060 8GB",
@@ -4747,8 +4747,8 @@
         {
           "Name": "GIGABYTE RTX 5060 8GB",
           "storeName": "Zicomputer",
-          "price": 135000.0,
-          "previousprice": null,
+          "price": 165000.0,
+          "previousprice": 135000.0,
           "url": "https://zicomputer.com/product/gigabyte-rtx-5060-windforce-max-oc-8gb/",
           "availability": "not available",
           "tdp": 145,
@@ -4757,7 +4757,8 @@
           "memorySize": "8 GB",
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
-          "bandwidth": "448 GB/s"
+          "bandwidth": "448 GB/s",
+          "updatedAt": 1796537589
         },
         {
           "Name": "GIGABYTE RTX 5060 8GB",
@@ -4869,8 +4870,8 @@
         {
           "Name": "ASUS RTX 5060 8GB",
           "storeName": "Zicomputer",
-          "price": 160000.0,
-          "previousprice": null,
+          "price": 170000.0,
+          "previousprice": 160000.0,
           "url": "https://zicomputer.com/product/asus-dual-geforce-rtx-5060-white-oc-8gb-gddr7/",
           "availability": "not available",
           "tdp": 145,
@@ -4879,7 +4880,8 @@
           "memorySize": "8 GB",
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
-          "bandwidth": "448 GB/s"
+          "bandwidth": "448 GB/s",
+          "updatedAt": 1796537674
         },
         {
           "Name": "ASUS RTX 5060 8GB",
@@ -4916,8 +4918,8 @@
         {
           "Name": "MSI RTX 5060 8GB",
           "storeName": "Zicomputer",
-          "price": 160000.0,
-          "previousprice": 145000.0,
+          "price": 165000.0,
+          "previousprice": 160000.0,
           "url": "https://zicomputer.com/product/msi-shadow-2x-rtx-5060-8gb/",
           "availability": "available",
           "tdp": 145,
@@ -4927,7 +4929,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1795508053
+          "updatedAt": 1796537700
         },
         {
           "Name": "MSI RTX 5060 8GB",
@@ -5482,8 +5484,8 @@
         {
           "Name": "POWERCOLOR RX 9060 XT 16GB",
           "storeName": "AMD House",
-          "price": 182500.0,
-          "previousprice": 180000.0,
+          "price": 185000.0,
+          "previousprice": 182500.0,
           "url": "https://amdhouse.pk/product/powercolor-reaper-rx-9060-xt-16gb-dual-fan-new-in-10-months-warranty/",
           "availability": "available",
           "tdp": 150,
@@ -5493,7 +5495,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "128-bit",
           "bandwidth": "288 GB/s",
-          "updatedAt": 1794462065
+          "updatedAt": 1796537834
         },
         {
           "Name": "XFX RX 9060 XT 16GB",
@@ -5828,8 +5830,8 @@
         {
           "Name": "ZOTAC RTX 5060 TI 8GB",
           "storeName": "RB Tech N Games",
-          "price": 188999.0,
-          "previousprice": 174999.0,
+          "price": 179999.0,
+          "previousprice": 188999.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/zotac-gaming-geforce-rtx-5060-ti-8gb-twin-edge-graphics-card/",
           "availability": "available",
           "tdp": 180,
@@ -5839,7 +5841,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1793941441
+          "updatedAt": 1796538071
         },
         {
           "Name": "ZOTAC RTX 5060 TI 8GB",
@@ -6411,8 +6413,8 @@
         {
           "Name": "ZOTAC RTX 5060 TI 16GB",
           "storeName": "RB Tech N Games",
-          "price": 274999.0,
-          "previousprice": 264999.0,
+          "price": 264999.0,
+          "previousprice": 274999.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/zotac-gaming-geforce-rtx-5060-ti-amp-16gb-graphics-card/",
           "availability": "available",
           "tdp": 180,
@@ -6422,7 +6424,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1794462197
+          "updatedAt": 1796538226
         },
         {
           "Name": "ZOTAC RTX 5060 TI 16GB",
@@ -7385,8 +7387,8 @@
         {
           "Name": "GIGABYTE RTX 5070 12GB",
           "storeName": "RB Tech N Games",
-          "price": 309999.0,
-          "previousprice": 299999.0,
+          "price": 299999.0,
+          "previousprice": 309999.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/gigabyte-geforce-rtx-5070-windforce-12gb-oc-sff-graphics-card/",
           "availability": "available",
           "tdp": 250,
@@ -7396,7 +7398,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "192-bit",
           "bandwidth": "672 GB/s",
-          "updatedAt": 1794462347
+          "updatedAt": 1796538656
         }
       ]
     },
@@ -7710,17 +7712,18 @@
         {
           "Name": "POWERCOLOR RX 9070 XT 16GB",
           "storeName": "AMD House",
-          "price": 237000.0,
-          "previousprice": null,
+          "price": 278000.0,
+          "previousprice": 237000.0,
           "url": "https://amdhouse.pk/product/powercolor-reaper-radeon-rx-9070-xt-16gb-gddr6-new-in-10-months-warranty/",
-          "availability": "not available",
+          "availability": "available",
           "tdp": 304,
           "company": "AMD",
           "powerConnectors": "2x 8-pin",
           "memorySize": "16 GB",
           "memoryType": "GDDR6",
           "memoryBus": "256-bit",
-          "bandwidth": "640 GB/s"
+          "bandwidth": "640 GB/s",
+          "updatedAt": 1796538773
         },
         {
           "Name": "XFX RX 9070 XT 16GB",
@@ -8514,17 +8517,18 @@
         {
           "Name": "ASUS TUF RTX 5070 TI 16GB",
           "storeName": "RB Tech N Games",
-          "price": 374999.0,
-          "previousprice": null,
+          "price": 464999.0,
+          "previousprice": 374999.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/asus-tuf-gaming-geforce-rtx-5070-ti-16gb-oc-edition-graphics-card/",
-          "availability": "not available",
+          "availability": "available",
           "tdp": 300,
           "company": "Nvidia",
           "powerConnectors": "1x 12VHPWR",
           "memorySize": "16 GB",
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
-          "bandwidth": "896 GB/s"
+          "bandwidth": "896 GB/s",
+          "updatedAt": 1796539163
         },
         {
           "Name": "ASUS PRIME RTX 5070 TI 16GB",
@@ -8952,8 +8956,8 @@
         {
           "Name": "ASUS PRIME RTX 5080 16GB",
           "storeName": "RB Tech N Games",
-          "price": 724999.0,
-          "previousprice": 564999.0,
+          "price": 699999.0,
+          "previousprice": 724999.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/asus-prime-geforce-rtx-5080-16gb-oc-edition-graphics-card/",
           "availability": "available",
           "tdp": 360,
@@ -8963,7 +8967,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "256-bit",
           "bandwidth": "960 GB/s",
-          "updatedAt": 1794462578
+          "updatedAt": 1796539277
         },
         {
           "Name": "ASUS PRIME RTX 5080 16GB",
@@ -9470,8 +9474,8 @@
         {
           "Name": "ASUS RTX 5090 32GB",
           "storeName": "RB Tech N Games",
-          "price": 3199999.0,
-          "previousprice": 2849999.0,
+          "price": 2549999.0,
+          "previousprice": 3199999.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/asus-rog-astral-geforce-rtx-5090-32gb-white-oc-edition-graphics-card/",
           "availability": "available",
           "tdp": 575,
@@ -9481,7 +9485,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "512-bit",
           "bandwidth": "1792 GB/s",
-          "updatedAt": 1793439699
+          "updatedAt": 1796539549
         },
         {
           "Name": "ASUS RTX 5090 32GB",
@@ -9516,8 +9520,8 @@
         {
           "Name": "ZOTAC RTX 5090 32GB",
           "storeName": "RB Tech N Games",
-          "price": 2999999.0,
-          "previousprice": 2449999.0,
+          "price": 2399999.0,
+          "previousprice": 2999999.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/zotac-gaming-geforce-rtx-5090-amp-extreme-infinity-32gb-graphics-card/",
           "availability": "available",
           "tdp": 575,
@@ -9527,7 +9531,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "512-bit",
           "bandwidth": "1792 GB/s",
-          "updatedAt": 1793439728
+          "updatedAt": 1796539576
         },
         {
           "Name": "Asus ROG Astral RTX 5090 32GB ",
