@@ -39161,8 +39161,8 @@
         {
           "Name": "Samsung 990 Pro 2TB Heatsink NVMe SSD ",
           "storeName": "Zicomputer",
-          "price": 108000.0,
-          "previousprice": null,
+          "price": 112000.0,
+          "previousprice": 108000.0,
           "url": "https://zicomputer.com/product/samsung-990-pro-2tb-heatsink-nvme-ssd/",
           "availability": "available",
           "Interface": "PCIe",
@@ -39170,7 +39170,8 @@
           "Capacity": "2 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "7450 MB/s",
-          "Sequential Write": "7450 MB/s"
+          "Sequential Write": "7450 MB/s",
+          "updatedAt": 1796906673
         },
         {
           "Name": "Samsung 2TB 990 PRO ",
@@ -39581,8 +39582,8 @@
         {
           "Name": "WD Green SN3000 500GB NVMe ",
           "storeName": "Zicomputer",
-          "price": 19000.0,
-          "previousprice": null,
+          "price": 28000.0,
+          "previousprice": 19000.0,
           "url": "https://zicomputer.com/product/wd-sn3000-ssd/",
           "availability": "not available",
           "Interface": "PCIe",
@@ -39590,7 +39591,8 @@
           "Capacity": "512 GB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "5000 MB/s",
-          "Sequential Write": "5000 MB/s"
+          "Sequential Write": "5000 MB/s",
+          "updatedAt": 1796906815
         }
       ]
     },
@@ -40100,8 +40102,8 @@
         {
           "Name": "WD Blue SN5000 500GB NVMe ",
           "storeName": "Zicomputer",
-          "price": 26500.0,
-          "previousprice": null,
+          "price": 27500.0,
+          "previousprice": 26500.0,
           "url": "https://zicomputer.com/product/wd-blue-sn5000-500gb-nvme-gen45000mb-s-read/",
           "availability": "available",
           "Interface": "Unknown",
@@ -40109,7 +40111,8 @@
           "Capacity": "500 GB",
           "Form Factor": "Unknown",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796906904
         },
         {
           "Name": "WD Blue SN5000 NVMe SSD 500GB ",
@@ -40963,8 +40966,8 @@
         {
           "Name": "Kingston NV2 1TB M.2 NVMe SSD ",
           "storeName": "Zicomputer",
-          "price": 28000.0,
-          "previousprice": null,
+          "price": 35000.0,
+          "previousprice": 28000.0,
           "url": "https://zicomputer.com/product/kingston-nv2-1tb-m2-nvme-ssd/",
           "availability": "not available",
           "Interface": "PCIe",
@@ -40972,7 +40975,8 @@
           "Capacity": "1 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796907033
         }
       ]
     },
@@ -41019,8 +41023,8 @@
         {
           "Name": "ADATA LEGEND 710 512GB NVMe Gen3 (2400MB/s)",
           "storeName": "Zicomputer",
-          "price": 15500.0,
-          "previousprice": null,
+          "price": 22000.0,
+          "previousprice": 15500.0,
           "url": "https://zicomputer.com/product/adata-legend-710-512gb-pcie-gen3-nvme-ssd/",
           "availability": "not available",
           "Interface": "PCIe",
@@ -41028,7 +41032,8 @@
           "Capacity": "512 GB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796907041
         }
       ]
     },
@@ -47683,8 +47688,8 @@
         {
           "Name": "Lexar NS100 1TB ",
           "storeName": "Zicomputer",
-          "price": 32000.0,
-          "previousprice": null,
+          "price": 40000.0,
+          "previousprice": 32000.0,
           "url": "https://zicomputer.com/product/lexar-ns100-1tb-2-5-sata-iii-ssd/",
           "availability": "not available",
           "Interface": "SATA",
@@ -47692,7 +47697,8 @@
           "Capacity": "1 TB",
           "Form Factor": "2.5-inch",
           "Sequential Read": "500-550 MB/s",
-          "Sequential Write": "450-520 MB/s"
+          "Sequential Write": "450-520 MB/s",
+          "updatedAt": 1796912135
         }
       ]
     },
@@ -47718,8 +47724,8 @@
         {
           "Name": "Lexar NS100 512GB  SATA III SSD",
           "storeName": "Zicomputer",
-          "price": 8500.0,
-          "previousprice": null,
+          "price": 26000.0,
+          "previousprice": 8500.0,
           "url": "https://zicomputer.com/product/lexar-ns100-512gb-2-5-sata-iii-ssd-high-speed-internal-storage-solution/",
           "availability": "not available",
           "Interface": "SATA",
@@ -47727,7 +47733,8 @@
           "Capacity": "512 GB",
           "Form Factor": "2.5-inch",
           "Sequential Read": "500-550 MB/s",
-          "Sequential Write": "450-520 MB/s"
+          "Sequential Write": "450-520 MB/s",
+          "updatedAt": 1796912137
         }
       ]
     },
@@ -47925,7 +47932,7 @@
           "price": 28900.0,
           "previousprice": null,
           "url": "https://zicomputer.com/product/samsung-870-evo-500gb-sata-ssd/",
-          "availability": "available",
+          "availability": "not available",
           "Interface": "SATA",
           "Protocol": "SATA III (6Gb/s)",
           "Capacity": "500 GB",
@@ -49233,8 +49240,8 @@
         {
           "Name": "TeamGroup CX2 256GB ",
           "storeName": "Zicomputer",
-          "price": 7500.0,
-          "previousprice": null,
+          "price": 16500.0,
+          "previousprice": 7500.0,
           "url": "https://zicomputer.com/product/teamgroup-cx2-256gb-2-5-sata-ssd/",
           "availability": "not available",
           "Interface": "SATA",
@@ -49242,7 +49249,8 @@
           "Capacity": "256 GB",
           "Form Factor": "2.5-inch",
           "Sequential Read": "500-550 MB/s",
-          "Sequential Write": "450-520 MB/s"
+          "Sequential Write": "450-520 MB/s",
+          "updatedAt": 1796912144
         }
       ]
     },
@@ -49290,8 +49298,8 @@
         {
           "Name": "Lexar NS100 256GB SSD",
           "storeName": "Zicomputer",
-          "price": 8500.0,
-          "previousprice": null,
+          "price": 16000.0,
+          "previousprice": 8500.0,
           "url": "https://zicomputer.com/product/lexar-ns100-256gb-2-5-sata-iii-ssd-high-speed-internal-storage-solution/",
           "availability": "not available",
           "Interface": "Unknown",
@@ -49299,7 +49307,8 @@
           "Capacity": "256 GB",
           "Form Factor": "Unknown",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912147
         }
       ]
     },
@@ -50165,8 +50174,8 @@
         {
           "Name": "XPG SPECTRIX S40G RGB 1TB  ",
           "storeName": "Zicomputer",
-          "price": 28000.0,
-          "previousprice": null,
+          "price": 40000.0,
+          "previousprice": 28000.0,
           "url": "https://zicomputer.com/product/xpg-spectrix-s40g-1tb-ssd/",
           "availability": "not available",
           "Interface": "Unknown",
@@ -50174,7 +50183,8 @@
           "Capacity": "1 TB",
           "Form Factor": "Unknown",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912152
         }
       ]
     },
@@ -51124,30 +51134,32 @@
         {
           "Name": "Transcend 225S 1TB SATA III ",
           "storeName": "Zicomputer",
-          "price": 21000.0,
-          "previousprice": null,
+          "price": 40000.0,
+          "previousprice": 21000.0,
           "url": "https://zicomputer.com/product/transcend-225s-1tb-sata-iii-6gb-s-2-5-ssd-reliable-and-affordable-storage/",
-          "availability": "available",
+          "availability": "not available",
           "Interface": "SATA",
           "Protocol": "SATA III (6Gb/s)",
           "Capacity": "1 TB",
           "Form Factor": "2.5-inch",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912157
         },
         {
           "Name": "Transcend 225S 1TB SATA III ",
           "storeName": "Zicomputer",
-          "price": 21000.0,
-          "previousprice": null,
+          "price": 40000.0,
+          "previousprice": 21000.0,
           "url": "https://zicomputer.com/product/transcend-225s-1tb-sata-iii-6gb-s-2-5-ssd-reliable-and-affordable-storage/",
-          "availability": "available",
+          "availability": "not available",
           "Interface": "SATA",
           "Protocol": "SATA III (6Gb/s)",
           "Capacity": "1 TB",
           "Form Factor": "2.5-inch",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912159
         },
         {
           "Name": "Transcend 225s 1TB SATA III ",
@@ -51194,8 +51206,8 @@
         {
           "Name": "LEGEND 960 1TB PCIe Gen4 x4 M.2 2280 SSD ",
           "storeName": "Zicomputer",
-          "price": 34500.0,
-          "previousprice": null,
+          "price": 40500.0,
+          "previousprice": 34500.0,
           "url": "https://zicomputer.com/product/legend-960-1tb-pcie-gen4-ssd/",
           "availability": "not available",
           "Interface": "PCIe",
@@ -51203,7 +51215,8 @@
           "Capacity": "1 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "5000-7000 MB/s",
-          "Sequential Write": "4000-6500 MB/s"
+          "Sequential Write": "4000-6500 MB/s",
+          "updatedAt": 1796912164
         }
       ]
     },
@@ -51215,8 +51228,8 @@
         {
           "Name": "WD Blue SN580 1TB Gen4 M.2 NVMe SSD ",
           "storeName": "Zicomputer",
-          "price": 18000.0,
-          "previousprice": null,
+          "price": 28500.0,
+          "previousprice": 18000.0,
           "url": "https://zicomputer.com/product/wd-blue-sn580-1tb-gen4-nvme-ssd/",
           "availability": "not available",
           "Interface": "PCIe",
@@ -51224,7 +51237,8 @@
           "Capacity": "1 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "5000-7000 MB/s",
-          "Sequential Write": "4000-6500 MB/s"
+          "Sequential Write": "4000-6500 MB/s",
+          "updatedAt": 1796912166
         }
       ]
     },
@@ -51236,8 +51250,8 @@
         {
           "Name": "TeamGroup MP44L SSD NVMe 1TB",
           "storeName": "Zicomputer",
-          "price": 28000.0,
-          "previousprice": null,
+          "price": 40000.0,
+          "previousprice": 28000.0,
           "url": "https://zicomputer.com/product/teamgroup-mp44l-ssd/",
           "availability": "not available",
           "Interface": "PCIe",
@@ -51245,7 +51259,8 @@
           "Capacity": "1 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912169
         }
       ]
     },
@@ -51257,8 +51272,8 @@
         {
           "Name": "TeamGroup T-Force Vulcan Z 1TB ",
           "storeName": "Zicomputer",
-          "price": 22500.0,
-          "previousprice": null,
+          "price": 38500.0,
+          "previousprice": 22500.0,
           "url": "https://zicomputer.com/product/teamgroup-t-force-vulcan-z-1tb-2-5-sata-ssd/",
           "availability": "available",
           "Interface": "Unknown",
@@ -51266,7 +51281,8 @@
           "Capacity": "1 TB",
           "Form Factor": "Unknown",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912171
         }
       ]
     },
@@ -51278,8 +51294,8 @@
         {
           "Name": "Kingston KC600 512GB SATA SSD",
           "storeName": "Zicomputer",
-          "price": 22000.0,
-          "previousprice": null,
+          "price": 26000.0,
+          "previousprice": 22000.0,
           "url": "https://zicomputer.com/product/kingston-kc600-512gb-ssd/",
           "availability": "not available",
           "Interface": "SATA",
@@ -51287,7 +51303,8 @@
           "Capacity": "512 GB",
           "Form Factor": "2.5-inch",
           "Sequential Read": "500-550 MB/s",
-          "Sequential Write": "450-520 MB/s"
+          "Sequential Write": "450-520 MB/s",
+          "updatedAt": 1796912173
         }
       ]
     },
@@ -51299,8 +51316,8 @@
         {
           "Name": "Hikvision E100 SSD 256GB ",
           "storeName": "Zicomputer",
-          "price": 11000.0,
-          "previousprice": null,
+          "price": 14000.0,
+          "previousprice": 11000.0,
           "url": "https://zicomputer.com/product/hikvision-e100-ssd/",
           "availability": "not available",
           "Interface": "Unknown",
@@ -51308,7 +51325,8 @@
           "Capacity": "256 GB",
           "Form Factor": "Unknown",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912176
         }
       ]
     },
@@ -51433,8 +51451,8 @@
         {
           "Name": "HIKSEMI Wave 256GB SATA SSD ",
           "storeName": "Zicomputer",
-          "price": 11500.0,
-          "previousprice": null,
+          "price": 13500.0,
+          "previousprice": 11500.0,
           "url": "https://zicomputer.com/product/hiksemi-wave-256gb-sata-ssd/",
           "availability": "available",
           "Interface": "PCIe",
@@ -51442,7 +51460,8 @@
           "Capacity": "256 GB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912236
         },
         {
           "Name": "HikSemi WAVE 256GB SATA 3.0 SSD ",
@@ -51692,8 +51711,8 @@
         {
           "Name": "HIKSEMI Wave 512GB SATA SSD ",
           "storeName": "Zicomputer",
-          "price": 13000.0,
-          "previousprice": null,
+          "price": 20000.0,
+          "previousprice": 13000.0,
           "url": "https://zicomputer.com/product/hiksemi-wave-512gb-sata-2-5%e2%80%b3-ssd-reliable-fast-storage-solution/",
           "availability": "available",
           "Interface": "PCIe",
@@ -51701,7 +51720,8 @@
           "Capacity": "512 GB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912374
         },
         {
           "Name": "HikSemi WAVE(S) SSD, 512GB SATAIII ",
@@ -51825,8 +51845,8 @@
         {
           "Name": "TeamGroup MP33 PRO 512GB NVMe SSD ",
           "storeName": "Zicomputer",
-          "price": 14000.0,
-          "previousprice": null,
+          "price": 21000.0,
+          "previousprice": 14000.0,
           "url": "https://zicomputer.com/product/teamgroup-mp33-pro-512gb-pcie-gen3x4-nvme-ssd/",
           "availability": "not available",
           "Interface": "Unknown",
@@ -51834,7 +51854,8 @@
           "Capacity": "512 GB",
           "Form Factor": "Unknown",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1796912500
         }
       ]
     },
@@ -52098,8 +52119,8 @@
         {
           "Name": "Transcend 110Q Gen3x4 500GB M.2 NVMe SSD ",
           "storeName": "Zicomputer",
-          "price": 14000.0,
-          "previousprice": null,
+          "price": 28000.0,
+          "previousprice": 14000.0,
           "url": "https://zicomputer.com/product/transcend-110q-gen3x4-500gb-nvme-ssd/",
           "availability": "not available",
           "Interface": "PCIe",
@@ -52107,7 +52128,8 @@
           "Capacity": "500 GB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "2000-3500 MB/s",
-          "Sequential Write": "1500-3000 MB/s"
+          "Sequential Write": "1500-3000 MB/s",
+          "updatedAt": 1796912631
         }
       ]
     },
