@@ -9924,8 +9924,8 @@
         {
           "Name": "RYZEN 9 9900X",
           "storeName": "AMD House",
-          "price": 109000.0,
-          "previousprice": null,
+          "price": 105000.0,
+          "previousprice": 109000.0,
           "url": "https://amdhouse.pk/product/amd-ryzen-9-9900x-socket-am5-cpu-new-chip-only-in-10-months-warranty/",
           "availability": "available",
           "Socket": "AM5",
@@ -9933,7 +9933,8 @@
           "Frequency": "4.4 GHz / 5.6 GHz",
           "TDP": "120W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR5-5600"
+          "Memory Support": "DDR5-5600",
+          "updatedAt": 1797250098
         },
         {
           "Name": "RYZEN 9 9900X",
@@ -10197,8 +10198,8 @@
         {
           "Name": "RYZEN 5 7600X",
           "storeName": "RB Tech N Games",
-          "price": 44999.0,
-          "previousprice": 48499.0,
+          "price": 39999.0,
+          "previousprice": 44999.0,
           "url": "https://rbtechngames.com/shop-2/computers/processors/amd-ryzen-5-7600x-4-7ghz-6-core-am5-processor/",
           "availability": "available",
           "Socket": "AM5",
@@ -10207,7 +10208,7 @@
           "TDP": "105W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR5-5200",
-          "updatedAt": 1793616049
+          "updatedAt": 1797250226
         },
         {
           "Name": "RYZEN 5 7600X",
@@ -10604,8 +10605,8 @@
         {
           "Name": "RYZEN 5 9600X",
           "storeName": "RB Tech N Games",
-          "price": 50499.0,
-          "previousprice": 52499.0,
+          "price": 48499.0,
+          "previousprice": 50499.0,
           "url": "https://rbtechngames.com/shop-2/computers/processors/amd-ryzen-5-9600x-desktop-processor-tray/",
           "availability": "available",
           "Socket": "AM5",
@@ -10614,7 +10615,7 @@
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR5-5600",
-          "updatedAt": 1793168573
+          "updatedAt": 1797250414
         },
         {
           "Name": "RYZEN 5 9600X",
@@ -10725,8 +10726,8 @@
         {
           "Name": "RYZEN 5 8400F",
           "storeName": "AMD House",
-          "price": 27500.0,
-          "previousprice": 29500.0,
+          "price": 26500.0,
+          "previousprice": 27500.0,
           "url": "https://amdhouse.pk/product/amd-ryzen-5-8400f-am5-chip-only-new/",
           "availability": "available",
           "Socket": "AM5",
@@ -10735,7 +10736,7 @@
           "TDP": "65W",
           "PCI-Express": "PCIe 4.0",
           "Memory Support": "DDR5-5200",
-          "updatedAt": 1795675059
+          "updatedAt": 1797250473
         },
         {
           "Name": "RYZEN 5 8400F",
@@ -11461,8 +11462,8 @@
         {
           "Name": "RYZEN 7 7700",
           "storeName": "RB Tech N Games",
-          "price": 53499.0,
-          "previousprice": null,
+          "price": 49999.0,
+          "previousprice": 53499.0,
           "url": "https://rbtechngames.com/shop-2/computers/processors/amd-ryzen-7-7700-gaming-processor-tray/",
           "availability": "available",
           "Socket": "AM5",
@@ -11470,7 +11471,8 @@
           "Frequency": "3.8 GHz / 5.3 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
-          "Memory Support": "DDR5-5200"
+          "Memory Support": "DDR5-5200",
+          "updatedAt": 1797250875
         },
         {
           "Name": "RYZEN 7 7700",
@@ -11553,8 +11555,8 @@
         {
           "Name": "RYZEN 5 7500F",
           "storeName": "RB Tech N Games",
-          "price": 30999.0,
-          "previousprice": 33499.0,
+          "price": 29499.0,
+          "previousprice": 30999.0,
           "url": "https://rbtechngames.com/shop-2/computers/processors/amd-ryzen-5-7500f-am5-6c-12t-processor-tray-new/",
           "availability": "available",
           "Socket": "AM5",
@@ -11563,7 +11565,7 @@
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR5-5200",
-          "updatedAt": 1793616745
+          "updatedAt": 1797250932
         },
         {
           "Name": "RYZEN 5 7500F",
@@ -11893,8 +11895,8 @@
         {
           "Name": "RYZEN 5 7600",
           "storeName": "RB Tech N Games",
-          "price": 37499.0,
-          "previousprice": 40999.0,
+          "price": 36499.0,
+          "previousprice": 37499.0,
           "url": "https://rbtechngames.com/shop-2/computers/processors/amd-ryzen-5-7600-gaming-processor-tray/",
           "availability": "available",
           "Socket": "AM5",
@@ -11903,7 +11905,7 @@
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR5-5200",
-          "updatedAt": 1795675393
+          "updatedAt": 1797251111
         },
         {
           "Name": "RYZEN 5 7600",
@@ -11986,8 +11988,8 @@
         {
           "Name": "RYZEN 7 5800X",
           "storeName": "Zicomputer",
-          "price": 54000.0,
-          "previousprice": null,
+          "price": 48000.0,
+          "previousprice": 54000.0,
           "url": "https://zicomputer.com/product/amd-ryzen-7-5800x-tray-cpu-processor/",
           "availability": "available",
           "Socket": "AM4",
@@ -11995,7 +11997,8 @@
           "Frequency": "3.8 GHz / 4.7 GHz",
           "TDP": "105W",
           "PCI-Express": "PCIe 4.0",
-          "Memory Support": "DDR4-3200"
+          "Memory Support": "DDR4-3200",
+          "updatedAt": 1797251122
         }
       ]
     },
@@ -12070,8 +12073,8 @@
         {
           "Name": "RYZEN 7 5700X",
           "storeName": "AMD House",
-          "price": 44500.0,
-          "previousprice": null,
+          "price": 43000.0,
+          "previousprice": 44500.0,
           "url": "https://amdhouse.pk/product/amd-ryzen-7-5700x-chip-only/",
           "availability": "available",
           "Socket": "AM4",
@@ -12079,7 +12082,8 @@
           "Frequency": "3.4 GHz / 4.6 GHz",
           "TDP": "65W",
           "PCI-Express": "PCIe 4.0",
-          "Memory Support": "DDR4-3200"
+          "Memory Support": "DDR4-3200",
+          "updatedAt": 1797251154
         },
         {
           "Name": "RYZEN 7 5700X",
@@ -12462,8 +12466,8 @@
         {
           "Name": "Core-i5 12400F ",
           "storeName": "AMD House",
-          "price": 37500.0,
-          "previousprice": 38000.0,
+          "price": 35500.0,
+          "previousprice": 37500.0,
           "url": "https://amdhouse.pk/product/intel-core-i5-12400f-chip-only-new-in-10-months-warranty/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -12472,7 +12476,7 @@
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR4-3200 / DDR5-4800",
-          "updatedAt": 1794631951
+          "updatedAt": 1797251441
         }
       ]
     },
@@ -12526,8 +12530,8 @@
         {
           "Name": "Intel Core i5 13400F ",
           "storeName": "Zicomputer",
-          "price": 38000.0,
-          "previousprice": 46000.0,
+          "price": 39000.0,
+          "previousprice": 38000.0,
           "url": "https://zicomputer.com/product/intel-core-i5-13400f-tray-cpu-processor/",
           "availability": "available",
           "Socket": "LGA1700",
@@ -12536,7 +12540,7 @@
           "TDP": "65W",
           "PCI-Express": "PCIe 5.0",
           "Memory Support": "DDR4-3200 / DDR5-4800",
-          "updatedAt": 1796241824
+          "updatedAt": 1797251492
         },
         {
           "Name": "Intel Core-i5 13400F ",
