@@ -39057,16 +39057,17 @@
         {
           "Name": "Kingston NV3 2TB NVME Gen4x4 SSD New ",
           "storeName": "AMD House",
-          "price": 55000.0,
-          "previousprice": null,
+          "price": 66500.0,
+          "previousprice": 55000.0,
           "url": "https://amdhouse.pk/product/kingston-nv3-2tb-nvme-gen4x4-ssd-new-in-10-months-warranty/",
-          "availability": "not available",
+          "availability": "available",
           "Interface": "PCIe",
           "Protocol": "NVMe PCIe 4.0 x4",
           "Capacity": "2 TB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "5000-7000 MB/s",
-          "Sequential Write": "4000-6500 MB/s"
+          "Sequential Write": "4000-6500 MB/s",
+          "updatedAt": 1797418477
         },
         {
           "Name": "Kingston NV3 2TB M.2 2280 NVMe SSD",
@@ -47147,7 +47148,7 @@
           "price": 144999.0,
           "previousprice": null,
           "url": "https://rbtechngames.com/shop-2/computers/storage/seagate-ironwolf-pro-14tb-nas-internal-hard-drive/",
-          "availability": "available",
+          "availability": "not available",
           "Interface": "Unknown",
           "Protocol": "Unknown",
           "Capacity": "14 TB",
