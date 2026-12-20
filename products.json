@@ -2389,8 +2389,8 @@
         {
           "Name": "MSI RTX 3060 12GB",
           "storeName": "Zah Computers",
-          "price": 173000.0,
-          "previousprice": 160000.0,
+          "price": 176000.0,
+          "previousprice": 173000.0,
           "url": "https://zahcomputers.pk/product/msi-geforce-rtx-3060-ventus-2x-12g-oc-12gb-gddr6-pci-express-4-0-graphics-card/",
           "availability": "available",
           "tdp": 170.0,
@@ -2400,7 +2400,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "192-bit",
           "bandwidth": "360 GB/s",
-          "updatedAt": 1794746655
+          "updatedAt": 1797768651
         },
         {
           "Name": "COLORFUL RTX 3060 12GB",
@@ -4950,8 +4950,8 @@
         {
           "Name": "MSI RTX 5060 8GB",
           "storeName": "Zah Computers",
-          "price": 198000.0,
-          "previousprice": 180000.0,
+          "price": 186000.0,
+          "previousprice": 198000.0,
           "url": "https://zahcomputers.pk/product/msi-ventus-geforce-rtx-5060-8gb-2x-oc-gddr7-pcie-5-0-x16-interface-graphics-card-white/",
           "availability": "available",
           "tdp": 145,
@@ -4961,7 +4961,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1794746655
+          "updatedAt": 1797768651
         },
         {
           "Name": "PNY GeForce RTX 5060 8GB",
@@ -5577,8 +5577,8 @@
         {
           "Name": "SAPPHIRE RX 9060 XT 16GB",
           "storeName": "Zah Computers",
-          "price": 195000.0,
-          "previousprice": null,
+          "price": 205000.0,
+          "previousprice": 195000.0,
           "url": "https://zahcomputers.pk/product/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-pci-express-5-0-x16-atx-graphics-card/",
           "availability": "available",
           "tdp": 170.0,
@@ -5587,7 +5587,8 @@
           "memorySize": "16 GB",
           "memoryType": "GDDR6",
           "memoryBus": "128-bit",
-          "bandwidth": "288 GB/s"
+          "bandwidth": "288 GB/s",
+          "updatedAt": 1797768651
         },
         {
           "Name": "SAPPHIRE RX 9060 XT 16GB",
@@ -5738,8 +5739,8 @@
         {
           "Name": "MSI RTX 5060 TI 8GB",
           "storeName": "Zah Computers",
-          "price": 212000.0,
-          "previousprice": 190000.0,
+          "price": 198000.0,
+          "previousprice": 212000.0,
           "url": "https://zahcomputers.pk/product/msi-shadow-geforce-rtx-5060-ti-8gb-2x-oc-plus-gddr7-pci-express-5-0-graphics-card/",
           "availability": "available",
           "tdp": 180.0,
@@ -5749,7 +5750,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1794746655
+          "updatedAt": 1797768651
         },
         {
           "Name": "MSI RTX 5060 TI 8GB",
@@ -5908,8 +5909,8 @@
         {
           "Name": "MSI RTX 5060 TI 8GB",
           "storeName": "Zah Computers",
-          "price": 212000.0,
-          "previousprice": 190000.0,
+          "price": 205000.0,
+          "previousprice": 212000.0,
           "url": "https://zahcomputers.pk/product/msi-geforce-rtx-5060-ti-8g-ventus-2x-plus-graphics-card/",
           "availability": "available",
           "tdp": 180,
@@ -5919,7 +5920,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1794746655
+          "updatedAt": 1797768651
         },
         {
           "Name": "ASUS RTX 5060 TI 8GB",
@@ -5971,8 +5972,8 @@
         {
           "Name": "MSI RTX 5060 TI 8GB",
           "storeName": "Zah Computers",
-          "price": 212000.0,
-          "previousprice": 190000.0,
+          "price": 205000.0,
+          "previousprice": 212000.0,
           "url": "https://zahcomputers.pk/product/msi-geforce-rtx-5060-ti-8g-ventus-2x-plus-graphics-card/",
           "availability": "available",
           "tdp": 180,
@@ -5982,7 +5983,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "128-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1794746655
+          "updatedAt": 1797768651
         }
       ]
     },
@@ -7020,8 +7021,8 @@
         {
           "Name": "MSI RTX 5070 12GB",
           "storeName": "Zah Computers",
-          "price": 350000.0,
-          "previousprice": 299000.0,
+          "price": 338000.0,
+          "previousprice": 350000.0,
           "url": "https://zahcomputers.pk/product/msi-ventus-geforce-rtx-5070-12g-2x-oc-gddr7-graphics-card/",
           "availability": "available",
           "tdp": 250,
@@ -7031,7 +7032,7 @@
           "memoryType": "GDDR7",
           "memoryBus": "192-bit",
           "bandwidth": "672 GB/s",
-          "updatedAt": 1794746655
+          "updatedAt": 1797768651
         },
         {
           "Name": "MSI RTX 5070 12GB",
@@ -16768,7 +16769,7 @@
           "price": 38000.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/maxsun-new-challenger-b650m-wifi-am5-support-7000-cpu-ddr5-motherboard/",
-          "availability": "available",
+          "availability": "not available",
           "CPU Socket": "AM5",
           "Chipset Model": "B650",
           "Memory Generation": "DDR5",
@@ -22447,7 +22448,7 @@
           "price": 46999.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/msi-b760m-gaming-plus-ddr5-wifi-lga-1700-atx-motherboard/",
-          "availability": "available",
+          "availability": "not available",
           "CPU Socket": "LGA1700",
           "Chipset Model": "B760",
           "Memory Generation": "DDR5",
@@ -23172,7 +23173,7 @@
           "price": 60000.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/asus-prime-b850-plus-wifi-csm-atx-motherboard/",
-          "availability": "available",
+          "availability": "not available",
           "CPU Socket": "AM5",
           "Chipset Model": "B850",
           "Memory Generation": "DDR5",
@@ -25788,7 +25789,7 @@
           "price": 98499.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/asus-x870-ayw-gaming-wifi-w-amd-x870-am5-atx-motherboard-1221-80a-drmos-power-stages-ddr5-pcie-5-0-ready-pcie-5-0-x16-3x-m-2-wi-fi-6-2-5gb-lan-hdmi-usb4-usb-20gbps-type-c-aura-sync/",
-          "availability": "available",
+          "availability": "not available",
           "CPU Socket": "AM5",
           "Chipset Model": "X870",
           "Memory Generation": "DDR5",
@@ -27108,7 +27109,7 @@
           "price": 164999.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/asus-rog-strix-x870e-e-gaming-wifi-amd-am5-x870-atx-motherboard-2/",
-          "availability": "available",
+          "availability": "not available",
           "CPU Socket": "AM5",
           "Chipset Model": "X870",
           "Memory Generation": "DDR5",
@@ -27532,7 +27533,7 @@
           "price": 46800.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/asus-b850m-ayw-gaming-wifi-micro-atx-motherboard/",
-          "availability": "available",
+          "availability": "not available",
           "CPU Socket": "AM5",
           "Chipset Model": "B850",
           "Memory Generation": "DDR5",
@@ -32119,28 +32120,30 @@
         {
           "Name": "ADATA 32GB 5600MHz ",
           "storeName": "Zah Computers",
-          "price": 122000.0,
-          "previousprice": null,
+          "price": 145000.0,
+          "previousprice": 122000.0,
           "url": "https://zahcomputers.pk/product/adata-32gb-5600mhz-c46-ddr5-so-dimm-laptop-memory/",
           "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "SODIMM",
           "Clock Speed": "5600 MHz",
           "Maximum Capacity": "32 GB",
-          "Maximum Speed": "5600 MHz"
+          "Maximum Speed": "5600 MHz",
+          "updatedAt": 1797768651
         },
         {
           "Name": "ADATA 32GB 5600MHz ",
           "storeName": "Zah Computers",
-          "price": 132000.0,
-          "previousprice": null,
+          "price": 150000.0,
+          "previousprice": 132000.0,
           "url": "https://zahcomputers.pk/product/adata-32gb-32gb-5600mhz-c46-ddr5-u-dimm-desktop-memory/",
           "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "SODIMM",
           "Clock Speed": "5600 MHz",
           "Maximum Capacity": "32 GB",
-          "Maximum Speed": "5600 MHz"
+          "Maximum Speed": "5600 MHz",
+          "updatedAt": 1797768651
         }
       ]
     },
@@ -38817,7 +38820,7 @@
           "price": 69000.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/samsung-1tb-990-pro-pcie-4-0-x4-m-2-internal-ssd/",
-          "availability": "not available",
+          "availability": "available",
           "Interface": "PCIe",
           "Protocol": "NVMe PCIe 4.0 x4",
           "Capacity": "1 TB",
@@ -44890,8 +44893,8 @@
         {
           "Name": "Samsung T9 1TB USB 3.2 Gen2x2 Portable External SSD",
           "storeName": "Zah Computers",
-          "price": 74000.0,
-          "previousprice": null,
+          "price": 70000.0,
+          "previousprice": 74000.0,
           "url": "https://zahcomputers.pk/product/samsung-t9-1tb-usb-3-2-gen2x2-portable-external-ssd/",
           "availability": "available",
           "Interface": "Unknown",
@@ -44899,7 +44902,8 @@
           "Capacity": "1 TB",
           "Form Factor": "Unknown",
           "Sequential Read": "Unknown",
-          "Sequential Write": "Unknown"
+          "Sequential Write": "Unknown",
+          "updatedAt": 1797768651
         }
       ]
     },
@@ -46240,7 +46244,7 @@
           "price": 240000.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/samsung-4tb-9100-pro-pcie-5-0-m-2-internal-ssd/",
-          "availability": "available",
+          "availability": "not available",
           "Interface": "PCIe",
           "Protocol": "NVMe PCIe 5.0",
           "Capacity": "4 TB",
@@ -47171,7 +47175,7 @@
           "price": 47500.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/kingston-kc3000-1tb-pcie-4-0-nvme-m-2-ssd/",
-          "availability": "available",
+          "availability": "not available",
           "Interface": "PCIe",
           "Protocol": "NVMe PCIe 4.0 x4",
           "Capacity": "1 TB",
@@ -54507,7 +54511,7 @@
           "price": 15000.0,
           "previousprice": null,
           "url": "https://zahcomputers.pk/product/xpg-pylon-650w-80plus-bronze-psu-power-supply-unit/",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "650W"
         },
         {
@@ -54601,7 +54605,7 @@
           "price": 16500.0,
           "previousprice": 16000.0,
           "url": "https://zahcomputers.pk/product/corsair-cx-series-cx550-550-watt-80-plus-bronze-atx-power-supply/",
-          "availability": "available",
+          "availability": "not available",
           "Wattage": "550W",
           "updatedAt": 1794746655
         }
@@ -60427,20 +60431,22 @@
         {
           "Name": "MSI MAG A850GL PCIE 5.0, 80 GOLD Fully Modular Gaming ",
           "storeName": "Zah Computers",
-          "price": 28499.0,
-          "previousprice": null,
+          "price": 32000.0,
+          "previousprice": 28499.0,
           "url": "https://zahcomputers.pk/product/msi-mag-a850gl-pcie-5-0-80-gold-fully-modular-gaming-psu-12vhpwr-cable-atx-3-0-compatible-850w-power-supply-white/",
           "availability": "available",
-          "Wattage": "850W"
+          "Wattage": "850W",
+          "updatedAt": 1797768651
         },
         {
           "Name": "MSI MAG A850GL PCIE 5.0, 80 GOLD Fully Modular Gaming",
           "storeName": "Zah Computers",
-          "price": 29499.0,
-          "previousprice": null,
+          "price": 32000.0,
+          "previousprice": 29499.0,
           "url": "https://zahcomputers.pk/product/msi-mag-a850gl-pcie-5-0-80-gold-fully-modular-gaming-psu-12vhpwr-cable-atx-3-0-compatible-850w-power-supply/",
-          "availability": "not available",
-          "Wattage": "850W"
+          "availability": "available",
+          "Wattage": "850W",
+          "updatedAt": 1797768651
         },
         {
           "Name": "MSI MAG A850GL 850W 80+ Gold ",
