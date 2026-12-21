@@ -31493,8 +31493,8 @@
         {
           "Name": "Adata 16GB (1x16GB) 5600MHz ",
           "storeName": "RB Tech N Games",
-          "price": 67499.0,
-          "previousprice": 69999.0,
+          "price": 61499.0,
+          "previousprice": 67499.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/adata-16gb-1x16gb-5600mhz-c46-ddr5-u-dimm-desktop-memory/",
           "availability": "available",
           "Memory Generation": "DDR5",
@@ -31502,7 +31502,7 @@
           "Clock Speed": "5600 MHz",
           "Maximum Capacity": "16 GB",
           "Maximum Speed": "5600 MHz",
-          "updatedAt": 1796340833
+          "updatedAt": 1797825132
         },
         {
           "Name": "ADATA 16GB 5600MHz",
@@ -32339,8 +32339,8 @@
         {
           "Name": "Lexar 16GB (1x16GB) 3200MHz DDR4 Memory",
           "storeName": "RB Tech N Games",
-          "price": 31999.0,
-          "previousprice": 34499.0,
+          "price": 31499.0,
+          "previousprice": 31999.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/lexar-16gb-1x16gb-3200mhz-ddr4-memory/",
           "availability": "available",
           "Memory Generation": "DDR4",
@@ -32348,7 +32348,7 @@
           "Clock Speed": "3200 MHz",
           "Maximum Capacity": "16 GB",
           "Maximum Speed": "3200 MHz",
-          "updatedAt": 1796341393
+          "updatedAt": 1797825692
         },
         {
           "Name": "Lexar 16GB 3200 MHz",
@@ -32400,8 +32400,8 @@
         {
           "Name": "ADATA 16GB (1×16) DDR4 3200MHz ",
           "storeName": "RB Tech N Games",
-          "price": 31999.0,
-          "previousprice": 34499.0,
+          "price": 31499.0,
+          "previousprice": 31999.0,
           "url": "https://rbtechngames.com/shop-2/computers/rams/adata-16gb-1x16-ddr4-3200mhz-premier-desktop-memory-stick/",
           "availability": "available",
           "Memory Generation": "DDR4",
@@ -32409,7 +32409,7 @@
           "Clock Speed": "3200 MHz",
           "Maximum Capacity": "16 GB",
           "Maximum Speed": "3200 MHz",
-          "updatedAt": 1796341445
+          "updatedAt": 1797825744
         },
         {
           "Name": "ADATA Premier 16GB 3200MHz ",
@@ -34984,7 +34984,7 @@
           "price": 120000.0,
           "previousprice": 105000.0,
           "url": "https://amdhouse.pk/product/transcend-jetram-64gb-ddr4-3200mhz-cl22-32gbx2-dual-channel-package-new-in-10-months-wty/",
-          "availability": "available",
+          "availability": "not available",
           "Memory Generation": "DDR4",
           "Form Factor": "DIMM (Desktop)",
           "Clock Speed": "3200 MHz",
@@ -35903,15 +35903,16 @@
         {
           "Name": "Transcend JetRam 64GB DDR5 32GBx2 4800MHz RAM Dual Channel Pack New 10months waranty",
           "storeName": "AMD House",
-          "price": 250000.0,
-          "previousprice": null,
+          "price": 235000.0,
+          "previousprice": 250000.0,
           "url": "https://amdhouse.pk/product/transcend-jetram-64gb-ddr5-5600mhz-ram-dual-channel/",
           "availability": "available",
           "Memory Generation": "DDR5",
           "Form Factor": "DIMM (Desktop)",
           "Clock Speed": "4800 MHz",
           "Maximum Capacity": "64 GB",
-          "Maximum Speed": "4800 MHz"
+          "Maximum Speed": "4800 MHz",
+          "updatedAt": 1797827032
         }
       ]
     },
