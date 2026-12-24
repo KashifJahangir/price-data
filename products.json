@@ -424,7 +424,7 @@
           "price": 28500.0,
           "previousprice": null,
           "url": "https://amdhouse.pk/product/sapphire-nitro-rx-580-8gb-used-no-box-in-2-weeks-warranty/",
-          "availability": "available",
+          "availability": "not available",
           "tdp": 185,
           "company": "AMD",
           "powerConnectors": "1x 8-pin",
@@ -1319,7 +1319,7 @@
           "price": 57000.0,
           "previousprice": 55000.0,
           "url": "https://amdhouse.pk/product/maxsun-geforce-rtx-2060-terminator-6gb-used-in-1-month-warranty/",
-          "availability": "available",
+          "availability": "not available",
           "tdp": 160,
           "company": "Nvidia",
           "powerConnectors": "1x 8-pin",
@@ -3378,8 +3378,8 @@
         {
           "Name": "ZOTAC RTX 3070 8GB",
           "storeName": "AMD House",
-          "price": 97500.0,
-          "previousprice": 96000.0,
+          "price": 99500.0,
+          "previousprice": 97500.0,
           "url": "https://amdhouse.pk/product/nvidia-geforce-zotac-rtx-3070-8gb-trinity-used-no-box-in-2-weeks-warranty/",
           "availability": "available",
           "tdp": 220,
@@ -3389,7 +3389,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "256-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1797566209
+          "updatedAt": 1798088017
         },
         {
           "Name": "ZOTAC RTX 3070 8GB",
@@ -3439,8 +3439,8 @@
         {
           "Name": "EAGLE GeForce RTX 3070 EAGLE 8GB",
           "storeName": "AMD House",
-          "price": 98500.0,
-          "previousprice": 96000.0,
+          "price": 99500.0,
+          "previousprice": 98500.0,
           "url": "https://amdhouse.pk/product/geforce-rtx-3070-eagle-8g-used-in-1-month-warranty/",
           "availability": "available",
           "tdp": 220,
@@ -3450,7 +3450,7 @@
           "memoryType": "GDDR6",
           "memoryBus": "256-bit",
           "bandwidth": "448 GB/s",
-          "updatedAt": 1797566215
+          "updatedAt": 1798088024
         },
         {
           "Name": "Arktek RTX 3070 8GB",
@@ -6418,7 +6418,7 @@
           "price": 264999.0,
           "previousprice": 274999.0,
           "url": "https://rbtechngames.com/shop-2/computers/graphics-card/zotac-gaming-geforce-rtx-5060-ti-amp-16gb-graphics-card/",
-          "availability": "available",
+          "availability": "not available",
           "tdp": 180,
           "company": "Nvidia",
           "powerConnectors": "1x 8-pin",
