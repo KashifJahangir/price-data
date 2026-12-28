@@ -39709,8 +39709,8 @@
         {
           "Name": "KIOXIA 256GB Gen4x4 NVME TLC ",
           "storeName": "AMD House",
-          "price": 10000.0,
-          "previousprice": null,
+          "price": 13500.0,
+          "previousprice": 10000.0,
           "url": "https://amdhouse.pk/product/kioxia-bg5-256gb-gen4x4-nvme-oem-without-packing-new-in-1-year-warranty/",
           "availability": "not available",
           "Interface": "PCIe",
@@ -39718,7 +39718,8 @@
           "Capacity": "256 GB",
           "Form Factor": "M.2 2280",
           "Sequential Read": "5000-7000 MB/s",
-          "Sequential Write": "4000-6500 MB/s"
+          "Sequential Write": "4000-6500 MB/s",
+          "updatedAt": 1798432465
         }
       ]
     },
